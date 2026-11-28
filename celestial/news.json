@@ -1,5 +1,21 @@
 [
   {
+    "id": "celestial-1.0.87",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.87",
+    "description": "Segure Shift e clique em um item do inventário para abrir o menu de ações disponíveis para ele, como equipar, encantar, gerenciar Soul Crystals ou compartilhar no chat. Disponível nas interfaces padrão e Classic.",
+    "date": "2026-11-28",
+    "order": -5.0
+  },
+  {
+    "id": "celestial-1.0.86",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.86",
+    "description": "Os números flutuantes de dano (Combat Text) voltaram nas interfaces padrão e Classic. O jogo continua respeitando suas preferências de exibição.",
+    "date": "2026-11-28",
+    "order": -4.0
+  },
+  {
     "id": "celestial-1.0.85",
     "category": "atualizacoes",
     "title": "Celestial 1.0.85",
