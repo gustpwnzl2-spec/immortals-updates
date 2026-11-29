@@ -1,11 +1,43 @@
 [
   {
+    "id": "celestial-1.0.90",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.90",
+    "description": "A L-Coin Store foi corrigida para os clientes EU, ES e PL. As 43 ofertas estão divididas entre Equipamentos (11), Consumables (8), Misc. (10), Streamer Store (6) e Adena Store (8).",
+    "date": "2026-11-29",
+    "order": -10
+  },
+  {
+    "id": "celestial-1.0.89",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.89",
+    "description": "A aba Special da L2 Store recebeu o Immortals Emote Scroll e os 12 pergaminhos de aparência para arma, escudo, armadura e capa, nas versões comum, Rare e Epic. Cada oferta custa 5 Immortals Coins.",
+    "date": "2026-11-29",
+    "order": -9
+  },
+  {
+    "id": "celestial-gift-calendar-20261129",
+    "category": "atualizacoes",
+    "title": "Servidor · Gift Calendar",
+    "description": "O Gift Calendar está disponível para contas VIP ou Premium após 30 minutos na sessão atual. O calendário mantém as 28 recompensas.",
+    "date": "2026-11-29",
+    "order": -8
+  },
+  {
+    "id": "celestial-em-teste-20261129",
+    "category": "atualizacoes",
+    "title": "Em teste · Ornaments e janela do alvo",
+    "description": "Em validação local: a janela de Ornaments recebeu uma nova tela inicial, categorias próprias e acesso aos nove emotes. O Target Priority e o Inspect Player / Show Drop ganharam novos ícones e posição, e o erro crítico do clique de prioridade recebeu uma correção. Essas mudanças estão em teste antes de chegar aos players.",
+    "date": "2026-11-29",
+    "order": -7
+  },
+  {
     "id": "celestial-1.0.88",
     "category": "atualizacoes",
     "title": "Celestial 1.0.88",
     "description": "Nove emotes chegaram ao Game Assistant. Cada troca usa um Immortals Emote Scroll. Os Ornaments ganharam pergaminhos comuns, Rare e Epic para armas, escudos, armaduras e capas. A atualização também inclui o losango dourado do retrato com efeito Premium, ajustes no painel de combate, chat e menu Shift + clique. Magic Fire agora pode ser usado até o nível 80, e o Immortals Cake dura 30 minutos.",
     "date": "2026-11-29",
-    "order": -6.0
+    "order": -6
   },
   {
     "id": "celestial-1.0.87",
@@ -13,7 +45,7 @@
     "title": "Celestial 1.0.87",
     "description": "Segure Shift e clique em um item do inventário para abrir o menu de ações disponíveis para ele, como equipar, encantar, gerenciar Soul Crystals ou compartilhar no chat. Disponível nas interfaces padrão e Classic.",
     "date": "2026-11-28",
-    "order": -5.0
+    "order": -5
   },
   {
     "id": "celestial-1.0.86",
@@ -21,7 +53,7 @@
     "title": "Celestial 1.0.86",
     "description": "Os números flutuantes de dano (Combat Text) voltaram nas interfaces padrão e Classic. O jogo continua respeitando suas preferências de exibição.",
     "date": "2026-11-28",
-    "order": -4.0
+    "order": -4
   },
   {
     "id": "celestial-1.0.85",
