@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.93",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.93",
+    "description": "Novos ícones para os pergaminhos de alteração de nick, cor do título e sexo. A Rune of Attribute ganhou a moldura de item selado. As marcas táticas de Clan, Command Channel e Party agora usam ícones nativos para arrastar. O Player Inspect recebeu ajustes nas molduras de equipamento, e a Emote Shop passou a consultar o saldo e os emotes já possuídos pelo inventário.",
+    "date": "2026-11-29",
+    "order": -13
+  },
+  {
     "id": "celestial-1.0.92",
     "category": "atualizacoes",
     "title": "Celestial 1.0.92",
