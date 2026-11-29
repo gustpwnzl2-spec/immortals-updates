@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.91",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.91",
+    "description": "Ornaments ganhou uma nova tela com categorias separadas para armas, armaduras e escudos, capas e emotes. A Emote Shop mostra nove emotes e abre a troca por Immortals Emote Scroll. A janela do alvo recebeu novos ícones e acesso mais rápido a Show Drop. A prévia de emotes ainda está pendente.",
+    "date": "2026-11-29",
+    "order": -11
+  },
+  {
     "id": "celestial-1.0.90",
     "category": "atualizacoes",
     "title": "Celestial 1.0.90",
@@ -22,14 +30,6 @@
     "description": "O Gift Calendar está disponível para contas VIP ou Premium após 30 minutos na sessão atual. O calendário mantém as 28 recompensas.",
     "date": "2026-11-29",
     "order": -8
-  },
-  {
-    "id": "celestial-em-teste-20261129",
-    "category": "atualizacoes",
-    "title": "Em teste · Ornaments e janela do alvo",
-    "description": "Em validação local: a janela de Ornaments recebeu uma nova tela inicial, categorias próprias e acesso aos nove emotes. O Target Priority e o Inspect Player / Show Drop ganharam novos ícones e posição, e o erro crítico do clique de prioridade recebeu uma correção. Essas mudanças estão em teste antes de chegar aos players.",
-    "date": "2026-11-29",
-    "order": -7
   },
   {
     "id": "celestial-1.0.88",
