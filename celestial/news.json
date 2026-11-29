@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.92",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.92",
+    "description": "O botão Preview da Emote Shop mostra o emote acima da cabeça do personagem. A loja pode ser movida pelo cabeçalho.",
+    "date": "2026-11-29",
+    "order": -12
+  },
+  {
     "id": "celestial-1.0.91",
     "category": "atualizacoes",
     "title": "Celestial 1.0.91",

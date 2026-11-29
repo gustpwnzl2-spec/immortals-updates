@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.91",
-  "ManifestId": "celestial-1.0.91",
+  "Version": "1.0.92",
+  "ManifestId": "celestial-1.0.92",
   "Files": [
     {
       "Path": "system/es/AdditionalItemGrp_ClassicAden.dat",
@@ -88,15 +88,15 @@
     },
     {
       "Path": "system/Interface.u",
-      "Sha256": "1114826ABAE7F3C0CFAF205D71B0D7528D30D48D2BF97354822014BED9DE91FA",
-      "Size": 11948841,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/b32c075db2825d553e8c747de46630fae7ccce6f/celestial/assets/1.0.91/system/Interface.u"
+      "Sha256": "1ADE466436FF31502449C835E4119395AC112589D49FF43E2664F63656F70D04",
+      "Size": 11953570,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/df0895b341f70b56c91200ea2681a453ea116409/celestial/assets/1.0.92/system/Interface.u"
     },
     {
       "Path": "system/InterfaceClassic.u",
-      "Sha256": "C8CBB521DFB3E75D9227C7DC374721726F11E4B79852D4938426E9E44AF204EC",
-      "Size": 14090294,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/b32c075db2825d553e8c747de46630fae7ccce6f/celestial/assets/1.0.91/system/InterfaceClassic.u"
+      "Sha256": "C30471CE245E575323CB1EB1B4F09B27E71E590FCD9CF79C7B882CA2AA8D0DD2",
+      "Size": 14095027,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/df0895b341f70b56c91200ea2681a453ea116409/celestial/assets/1.0.92/system/InterfaceClassic.u"
     },
     {
       "Path": "system/pl/AdditionalItemGrp_ClassicAden.dat",
@@ -154,15 +154,15 @@
     },
     {
       "Path": "system/Interface.xdat",
-      "Sha256": "A70C3BE9CF8194C9A36E57C0BAC547FA9E4621894EB2DB6BD2D9FA92289BBD69",
-      "Size": 7643592,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/b32c075db2825d553e8c747de46630fae7ccce6f/celestial/assets/1.0.91/system/Interface.xdat"
+      "Sha256": "E3A7E0BD304B5B84407C97BAE6899C9F79021BCC3033A99AFA7FBBBFE82E3C2A",
+      "Size": 7643885,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/df0895b341f70b56c91200ea2681a453ea116409/celestial/assets/1.0.92/system/Interface.xdat"
     },
     {
       "Path": "system/InterfaceClassic.xdat",
-      "Sha256": "F4D56E8E96FE6004D326985A959B875B7F67DB5FC3E130328BD9D8FB46E5D73E",
-      "Size": 8279941,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/b32c075db2825d553e8c747de46630fae7ccce6f/celestial/assets/1.0.91/system/InterfaceClassic.xdat"
+      "Sha256": "376576DDEA459B672FD825C03B2E9572A4E3B49B6155E8CC18584FA8489CD4A7",
+      "Size": 8280234,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/df0895b341f70b56c91200ea2681a453ea116409/celestial/assets/1.0.92/system/InterfaceClassic.xdat"
     },
     {
       "Path": "system/eu/PawnAnimData.dat",
@@ -1714,5 +1714,5 @@
     }
   ],
   "RemovedFiles": [],
-  "Signature": "S/HTERkmqDpy\u002B/MZ/rzKeY0dZMCBl6g8SsMzefQ\u002BHRM7YG98HfcxJOreoITtSWSQ/7AULm3ElsC3HDoqgqkExLEzC8H2leOFPLUbuPke5eldDrjMF2nAz0xDm5gU0xbJ5o\u002BTDQxCk6S7jLEJNdbdaeo17Glod5TVWyDX4LBLp4D1tzF9fNY8jopTRIogl1aqpTd\u002BJFS4OnvISH64vQm1wJ4CCdHUNqSaML/oLcNIVEzdftGzUEXr8k5nCCJgrd/2kOgacQ1trjTw0MnBkcHD4j5ltExV6edQB76A\u002B7SAlFj3h\u002BGsM7qGrFBtnWJrOy7/AvvBEZCUb73BFuZ1ysfslKd93EogSwWFNzyrrtOUS01nTDCjteL/UAbjr63UXcKlb2/hxku5oKcZPl6WHgXF3iSi/3hOq2V6iZZMfX2QoT1WGHln9ghN5APjN5wsbibaG3G\u002BWMYNAFOFJyIZ0592BMaAHEeqTiz2a9NqLga6sCV5BI44220Bbv1IKJe/ZXxh"
+  "Signature": "0NLiSK6W2S5sT9KE3bo1sxn7Na5qyKGdd\u002Bt2/bVY99KGaHOq3qduNHw4hwYdU6\u002BCGgZnfz9ATkQb8DAUqfVqzGIOPzhSLHsn\u002Ble8aKyzmTOsG7\u002BXBFrMLNt8ostykXxGQki\u002B9jXeCKl6Dmq4nkYztKS7Yjdc\u002BSiOj9UFT0A03sT4z6T1jPnXNmXmDFvBBzNfKL0QHYNe19qnCBHlxrY1wB1N/HL3O8mMC40gFXpRMcnALjYitrcpd\u002BnyrVAL/k\u002BZkKdN8ojns0rXQJka0oj9tlocjCdc65JzLmZPto/9QEmMNJ25l7cZgcFSstYIbfLyvl/RbCbgmVZh0Dit5lHMIL2u5uGPp8lXpgKo/roQd/0tZRjDxhFUvoUn5kp9sl7nlaZQF3/hTXgww2VXZIeP81BB2C/570oUyUfhNwsFBg1p7\u002BgMLZmVwtOjxljrZp78bJFVmKmt8XHjoRyoBbWve4DfoRPNPDxhAa9UeGFSz9XmgO2PBn0XhuGQoiED4zGr"
 }
