@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.94",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.94",
+    "description": "O pergaminho de cor do título vendido na loja agora usa o T tricolor com moldura Sealed. Os pergaminhos de troca de nick e sexo receberam correções na abertura do formulário e na confirmação.",
+    "date": "2026-11-29",
+    "order": -14
+  },
+  {
     "id": "celestial-1.0.93",
     "category": "atualizacoes",
     "title": "Celestial 1.0.93",
