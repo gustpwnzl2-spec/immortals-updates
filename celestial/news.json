@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.96",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.96",
+    "description": "O launcher recebeu os arquivos da skin Daemon para Ornaments → Armors. A aparência requer um Immortals Armor Appearance Scroll e uma variante compatível.",
+    "date": "2026-11-29",
+    "order": -16
+  },
+  {
     "id": "celestial-1.0.95",
     "category": "atualizacoes",
     "title": "Celestial 1.0.95",
