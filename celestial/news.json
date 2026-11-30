@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.99",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.99",
+    "description": "A L2 Store voltou a exibir os preços em IC (Immortals Coin). As descrições que apareciam duas vezes nos tooltips foram corrigidas. Os valores e limites de compra permanecem os mesmos.",
+    "date": "2026-11-30",
+    "order": -19
+  },
+  {
     "id": "celestial-1.0.98",
     "category": "atualizacoes",
     "title": "Celestial 1.0.98",
