@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.100",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.100",
+    "description": "O Bartz recebeu um ajuste nas dimensões do modelo para exibir as botas inteiras na seleção de personagem. No cliente em inglês, a postura de repouso usa braços cruzados e adagas na cintura, e a Half Mask of Glory foi alinhada ao rosto.",
+    "date": "2026-11-30",
+    "order": -20
+  },
+  {
     "id": "celestial-1.0.99",
     "category": "atualizacoes",
     "title": "Celestial 1.0.99",

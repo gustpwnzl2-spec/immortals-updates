@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.99",
-  "ManifestId": "celestial-1.0.99",
+  "Version": "1.0.100",
+  "ManifestId": "celestial-1.0.100",
   "Files": [
     {
       "Path": "system/es/AdditionalItemGrp_ClassicAden.dat",
@@ -166,15 +166,15 @@
     },
     {
       "Path": "system/eu/PawnAnimData.dat",
-      "Sha256": "E9F4D038D7160BF63D6C09119A9846C011C2657B97B7D081E0736511BFD23BF5",
+      "Sha256": "53560CF2F25755B9B1D08DA7ABFDA560C31F0C901FBC2526B58C570703A77EAD",
       "Size": 287280,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-v1.0.79/system__eu__PawnAnimData.dat"
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/583d293a5e756c289067cc9af2c2f3c1b2a64617/celestial/assets/1.0.100/system/eu/PawnAnimData.dat"
     },
     {
       "Path": "system/LineageWarrior.u",
-      "Sha256": "9E872BD521EDDFF0E3E98481A2F391B872361B8D9F0C174B1CE7A16665BB80D0",
-      "Size": 28386,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-v1.0.78/system__LineageWarrior.u"
+      "Sha256": "912CEC29F8864ADCD2E4021C6B12AA44763391A111C1B45D2F35A73CEB7655BD",
+      "Size": 51294,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/583d293a5e756c289067cc9af2c2f3c1b2a64617/celestial/assets/1.0.100/system/LineageWarrior.u"
     },
     {
       "Path": "system/eu/AdditionalEffect_Classic.dat",
@@ -1801,8 +1801,14 @@
       "Sha256": "62477136193A424E54327F6E5C89892D1E06CC2293A873CDE039F2A0499BA5B4",
       "Size": 20316,
       "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/f8e18b5d506fe21c266468acc029ae3f1e697f32/celestial/assets/1.0.98/SysTextures/ImmortalsFieldChests.utx"
+    },
+    {
+      "Path": "system/eu/Hairaccessorylocgrp.dat",
+      "Sha256": "EA3594253F2B0BCB58E5559D7AC405690D44AA2C3A663D8D054566308EF92D5E",
+      "Size": 3760,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/583d293a5e756c289067cc9af2c2f3c1b2a64617/celestial/assets/1.0.100/system/eu/Hairaccessorylocgrp.dat"
     }
   ],
   "RemovedFiles": [],
-  "Signature": "eXzpXQGUVWzYiFFWoql38rjneB3Its04MS1NqBJiLQMTmob7Hn3sTFAkIATbDIAKN8upo8iJIuUD9NNDrO\u002B79MVFrK56agzmerHhTkJ/ATewEmYi\u002BZOXrVVHyIBjbzQJ1wuq/6Mlq5i9j8TXIp4NJwX57bHPq/Ds3Emr3PONppNqdBcyQbaEKZ82aoF6EkB3XiLLnXPxyE/BFKhrWe\u002Bi1ceqzitiUNDvPDl3GJlAY3engP9THBNWye41C2xHfzkm0q6/6CpjdM6selF3huF3tgRDJOxeqbZANUsQ1LAOa\u002BPEbDYvdqfKOfTFUHx7ecGZtfBWOl5LPQY3ZbR\u002BA7WM4XyyQ0iWnctFYkb0oXv1/AukXZ4bRNcLOvbuCBiS4feX2GyhMHpJPqAHZ8Xv6Sk83pnzfxZlAO7v\u002BFsGbdhP13JEsit7EE6p12\u002BIA//FhcR1jpk7Awx65gfpkIhsJrisKu9J6syPRSt6wxC22\u002BtWXwWTICa0W0Du1BMU11muHywI"
+  "Signature": "k4c\u002BdG984sESZd\u002Bhe4HwMHHJycESl0Fj00Fu6WIwxJWerQ6VFF3SOO14A\u002BIJ3ld6SwocoIpFSd5N72YTsjwvi3qeYhmeU03VA8mM0RqwqPY6AImOIZ4ixVPN97pHpXutGHyT5w0R6n3Am3WIFAHfVJRJKhCTl/4Ju7p7ELbeVijOcBxoX2DvumzK8zWfYb5PDO0Q2Ls2i/9YIjE8bpQALZ04/kl9KmmcxVcL5R2rwoY5bKZFhIouK4M3EaJG\u002BsutZrMH0ekOqA/5KyOufxpAdh6PEZtL2rV5AP6SQiiRm0p/D7iM4B\u002BM8YNo80QlGP3IZISPtdtWw5lxsTDSnpO10GPrfI4P/MVlDbgoqa5FFIatWaZCcOBCkMlfSEL2jmWYiSuukOxuuOBuiKVxWDmWRa1V7KfdsRdCg8EGBU\u002BEdH/Ib9S8lBroJlHtd831IQS/65WONxlNa1kwsmJQdFdWbLLN9BIpix2y2y8sh1CbH8sqAMy/et8B5suU4rcsNSf6"
 }
