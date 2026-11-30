@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.98",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.98",
+    "description": "Atualizamos as habilidades de Adventurer, Wind Rider, Ghost Hunter e Vanguard. O L2 Store ganhou uma nova organização e destaques na aba Main, com limite de uma compra diária por conta para cada Extra Pass. Também atualizamos os baús e fragmentos dos chefes de campo, os itens Immortals Daily e os ícones ao arrastar itens.",
+    "date": "2026-11-30",
+    "order": -18
+  },
+  {
     "id": "celestial-1.0.97",
     "category": "atualizacoes",
     "title": "Celestial 1.0.97",
