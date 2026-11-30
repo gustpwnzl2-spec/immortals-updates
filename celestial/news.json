@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.101",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.101",
+    "description": "O painel Ornaments foi atualizado. Armaduras usam 1 scroll da raridade indicada. Armas comuns usam 2 scrolls e armas Rare usam 3. Capas liberadas usam 3 scrolls comuns. Os visuais de dragão continuam disponíveis para prévia. A L2 Store exibe os preços atualizados em IC e retirou Weapon Epic, Cloak Rare e Cloak Epic.",
+    "date": "2026-11-30",
+    "order": -21
+  },
+  {
     "id": "celestial-1.0.100",
     "category": "atualizacoes",
     "title": "Celestial 1.0.100",
