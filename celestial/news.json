@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.102",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.102",
+    "description": "Corrigimos a prévia do Bartz na seleção de personagens no cliente em inglês. A verificação de arquivos do launcher passa a manter os catálogos corrigidos do lobby.",
+    "date": "2026-11-30",
+    "order": -22
+  },
+  {
     "id": "celestial-1.0.101",
     "category": "atualizacoes",
     "title": "Celestial 1.0.101",
