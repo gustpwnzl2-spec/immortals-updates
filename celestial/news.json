@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.103",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.103",
+    "description": "O Celestial mudou de hospedagem. Atualize pelo launcher e entre com a mesma conta para acessar seus personagens.",
+    "date": "2026-12-01",
+    "order": -23
+  },
+  {
     "id": "celestial-1.0.102",
     "category": "atualizacoes",
     "title": "Celestial 1.0.102",
