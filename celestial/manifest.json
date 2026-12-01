@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.103",
-  "ManifestId": "celestial-1.0.103",
+  "Version": "1.0.104",
+  "ManifestId": "celestial-1.0.104",
   "Files": [
     {
       "Path": "system/es/AdditionalItemGrp_ClassicAden.dat",
@@ -1807,8 +1807,14 @@
       "Sha256": "EA3594253F2B0BCB58E5559D7AC405690D44AA2C3A663D8D054566308EF92D5E",
       "Size": 3760,
       "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/583d293a5e756c289067cc9af2c2f3c1b2a64617/celestial/assets/1.0.100/system/eu/Hairaccessorylocgrp.dat"
+    },
+    {
+      "Path": "LauncherUpdate/AtualizarLauncher.exe",
+      "Sha256": "3FE6CE4B29AD0931C4EF6AD7D2E6C394444C9DAF76B15DD77A8A664DB7E17DCD",
+      "Size": 89795004,
+      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/32594ba900345de0dc46b4a4d1504eec83119717/celestial/assets/1.0.104/LauncherUpdate/AtualizarLauncher.exe"
     }
   ],
   "RemovedFiles": [],
-  "Signature": "BzpjvnleTXGd1vigb\u002BkEtSrfCnwedP2krShRBg4KlWXkKZ/QNqvRl9Gwv1bnen1HGJTrYfGiFyW9YGZN7eUtS6eF5y3MUBQKZXpdkDmwP1/fwebIoBvuwYDuUrxyW\u002BlkrkVf2/tPrGhEiRmG66nk3lksy/fj7ZMQGPD4ve9wJ675JsFPLWYMgSIzJOCbe5BJVVuHyq0wTX/zdnvh5VI0OdtnLqa0OHhzuvYbzriowPjF1NRPI\u002BdC1ZmNkYx9pbw\u002Bo5KYE46hUd0XQN2vm4HDzDiqUh133I/Os4I0nWzCylC\u002BOrqMW53vMWFkquvQDekn3TiBoe\u002B23gyX26N1EM04iKxHq6znnnaGX\u002B/zuYEfxwJxQY6M9/gsXWcK7fxe3Pchplodb2Bpvz/SRB3hAarOvJiAVieNmyYRMmron7oQoqPWt5gbfdPwNCJvj/6k7XYIkvSAhZ2KFoud7SzUzXlCqryLksoO2tQ0MUgB4RXRNoWaDuR7OAJhdJ4dpaTwxgIK"
+  "Signature": "IWlH2o7UvS0rMtvH0JHJOe676MEt3bi85C9EKnNpLNKIBJMmwKHX\u002BtnNu3cfbpCjOxpE7EFon0sIR1NHhFtlorZtYnBAhsGeSumlyWghFtTUH6YVi1slzowfnopk5yf3wsEV6OrEKFudRpMFWtVfid7EQwdlpnvrBJf/1APb\u002BULbYtxmjgydHedd0TPabeFbTFbRsfi7MkCJFlnj21RWitDVSa0tnyXUhRzcpchjav1Ec4TADpGvjzcniXakdczMhPRNrM2XRf9yOUSPszCDNu/4wCwMxN64AeiwKB66WtmY3oVaTK/GrMRsr4AGIQq/CIlyKJxcFJwQ7geJ\u002BzY2hLW3Bf\u002BrRC3/GjvDEq897ZNeO9wdwCD4qkwuwIlOV4By5gU/WuUI8\u002Bf8Itgz\u002B3nm1JmDdrLuhHabYOzSx0cLZRxOPLY6R\u002BECJpJP0eq2OSJ4/A99UlBdT6ozgrj9n6Fl9mwzuUpn/8zWFmlq72zySF7l1FOKQ\u002BdvsDg\u002BVLE16SU5"
 }

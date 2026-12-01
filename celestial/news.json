@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.104",
+    "category": "atualizacoes",
+    "title": "Novo visual do launcher Immortals",
+    "description": "Clique em Verificar arquivos e aguarde a conclusão. Feche o launcher e abra LauncherUpdate\\AtualizarLauncher.exe dentro da pasta do cliente. Depois volte a usar o mesmo atalho. Você pode reaproveitar o jogo que já tem instalado.",
+    "date": "2026-12-01",
+    "order": -24.0
+  },
+  {
     "id": "celestial-1.0.103",
     "category": "atualizacoes",
     "title": "Celestial 1.0.103",
