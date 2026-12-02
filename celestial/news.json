@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.106",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.106 · Blue Dragon Boost e Offline Crystal",
+    "description": "O launcher distribui os ícones e descrições das novas ofertas da aba Specials. Blue Dragon Boost custa 15 IC, dura 15 dias e concede +20% de XP e SP e bônus de atributos. Immortals - Offline Crystal custa 5 IC, com limite de duas compras por dia por conta, e mantém o Auto Hunting por até 12 horas após a desconexão. Use Verificar arquivos para atualizar o cliente.",
+    "date": "2026-12-01",
+    "order": -30
+  },
+  {
     "id": "celestial-1.0.105",
     "category": "atualizacoes",
     "title": "Celestial 1.0.105 · Novo visual da Immortals Store",
