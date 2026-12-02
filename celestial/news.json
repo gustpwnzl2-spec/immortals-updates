@@ -1,5 +1,45 @@
 [
   {
+    "id": "celestial-1.0.105",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.105 · Novo visual da Immortals Store",
+    "description": "A loja ganhou uma vitrine em três colunas, banner Special Offers, busca reposicionada e sete abas que ocupam a barra inteira. Recommended e Popular alternam a vitrine. Os preços e o saldo exibem o ícone de IC. Os cartões de destaque usam Buy e Gift quando a oferta permite, e a paginação foi ajustada. O Base Effect da Rune of Attribute agora aparece em verde.",
+    "date": "2026-12-01",
+    "order": -29
+  },
+  {
+    "id": "celestial-1.0.105-interface",
+    "category": "atualizacoes",
+    "title": "Ornaments, botões de alvo e Clan Stronghold",
+    "description": "Ornaments recebe prévias de Valakas, Antharas, Fafurion e Lindvior. A disponibilidade da prévia varia por raça, sexo e classe. Os botões de alvo ganharam ícones mais suaves e dicas de Target Priority, Inspect Player e Show Drop. A descrição de Clan Stronghold Effect passa a valer em qualquer área, sem citar Cruma Tower.",
+    "date": "2026-12-01",
+    "order": -28
+  },
+  {
+    "id": "celestial-1.0.105-farm-previa",
+    "category": "atualizacoes",
+    "title": "Prévia do GameServer · Farm e Clan Strongholds",
+    "description": "Em testes, foram fixados 25 Clan Stronghold Devices em seis mapas, com mobs em até 1.500 unidades dos dispositivos. Após a captura, abater um mob elegível perto do dispositivo concede +50% de XP e SP por 5 minutos aos membros do clã em até 1.000 unidades. A aplicação do efeito foi confirmada em Dragon Valley no servidor de testes. A disponibilidade na VPS depende da atualização do GameServer.",
+    "date": "2026-12-01",
+    "order": -27
+  },
+  {
+    "id": "celestial-1.0.105-progresso-previa",
+    "category": "atualizacoes",
+    "title": "Prévia do GameServer · Chat, IC, Sayha e drops",
+    "description": "O canal ! alcança todas as cidades. Cada conta recebe 1.000 IC uma vez após a ativação. A Sayha’s Grace fica cheia e mantém o bônus base de +300% de XP. Spirit Ore sai dos drops de NPCs, e Obtain Item deixa de mostrar Wood, materiais e itens de quest. São mudanças de GameServer testadas localmente, com ativação na VPS vinculada à atualização do servidor.",
+    "date": "2026-12-01",
+    "order": -26
+  },
+  {
+    "id": "celestial-1.0.105-ofertas-previa",
+    "category": "atualizacoes",
+    "title": "Prévia da Immortals Store · Blue Dragon Boost e Offline Crystal",
+    "description": "Em teste para a aba Specials, Blue Dragon Boost dura 15 dias, custa 15 IC e aumenta XP e SP em 20%, além de atributos de combate. O Offline Crystal prevê até 12 horas de Auto Hunting offline por 5 IC, com até duas compras diárias por conta. A abertura dessas ofertas depende da versão de GameServer e da validação em jogo.",
+    "date": "2026-12-01",
+    "order": -25
+  },
+  {
     "id": "celestial-1.0.104",
     "category": "atualizacoes",
     "title": "Novo visual do launcher Immortals",
