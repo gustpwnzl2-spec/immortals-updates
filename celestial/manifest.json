@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.113",
-  "ManifestId": "celestial-1.0.113-special-craft",
+  "Version": "1.0.114",
+  "ManifestId": "celestial-1.0.114-arcana-burst",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -2188,9 +2188,9 @@
     },
     {
       "Path": "system/es/SkillAcquire_ClassicAden.dat",
-      "Sha256": "2960CF3F31A623337D016B903C5D3738F9E704D70B40EC42BAACE7BAABFD2485",
-      "Size": 106160,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__es__SkillAcquire_ClassicAden.dat"
+      "Sha256": "F8AEFF4BC7B7AE3FF384AB68D42F6E9C1261FEFB95DDE5704377029E068B3F12",
+      "Size": 104880,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__es__SkillAcquire_ClassicAden.dat"
     },
     {
       "Path": "system/es/SkillName_ClassicAden-es.dat",
@@ -2200,9 +2200,9 @@
     },
     {
       "Path": "system/es/Skillgrp_ClassicAden.dat",
-      "Sha256": "78EF49F89E29BFB3F8704C4F4F6F33E9B206F9DA8ACB9A5A0A7CA2C341D51D8D",
-      "Size": 510128,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__es__Skillgrp_ClassicAden.dat"
+      "Sha256": "8591069CDABFFF8D5B49F5B1BB019973A10A4FE3603E233C61536DEC948E362F",
+      "Size": 509616,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__es__Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/character_style_ClassicAden-es.dat",
@@ -2266,9 +2266,9 @@
     },
     {
       "Path": "system/eu/SkillAcquire_ClassicAden.dat",
-      "Sha256": "8C3BA0BD0B8AB5135644C3E92B8B9D12B68B487CA7858548B133F345549B4984",
-      "Size": 106672,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__eu__SkillAcquire_ClassicAden.dat"
+      "Sha256": "F8A14DD11D712CEA183E1EE912DEA108C8093FE8B055070341C29708D13FC7B9",
+      "Size": 105392,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__eu__SkillAcquire_ClassicAden.dat"
     },
     {
       "Path": "system/eu/SkillName_ClassicAden-eu.dat",
@@ -2278,9 +2278,9 @@
     },
     {
       "Path": "system/eu/Skillgrp_ClassicAden.dat",
-      "Sha256": "B1B32335C2230141A672CACA5EAA09EBB07E9D9A545D2F60945B3007847D1024",
-      "Size": 510128,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__eu__Skillgrp_ClassicAden.dat"
+      "Sha256": "22ED7F5F194518109E94023D4A725189E4A065AF6FF64B2BBABE3CA2B768CFD9",
+      "Size": 509616,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__eu__Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/character_style_ClassicAden-eu.dat",
@@ -2344,9 +2344,9 @@
     },
     {
       "Path": "system/pl/SkillAcquire_ClassicAden.dat",
-      "Sha256": "2960CF3F31A623337D016B903C5D3738F9E704D70B40EC42BAACE7BAABFD2485",
-      "Size": 106160,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__pl__SkillAcquire_ClassicAden.dat"
+      "Sha256": "F8AEFF4BC7B7AE3FF384AB68D42F6E9C1261FEFB95DDE5704377029E068B3F12",
+      "Size": 104880,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__pl__SkillAcquire_ClassicAden.dat"
     },
     {
       "Path": "system/pl/SkillName_ClassicAden-pl.dat",
@@ -2356,9 +2356,9 @@
     },
     {
       "Path": "system/pl/Skillgrp_ClassicAden.dat",
-      "Sha256": "194FBEE8B7EA8670951F9683BF4B8C296A67DFCA75CA3D98FA1B2834B1A80A70",
-      "Size": 510000,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.111-assets/system__pl__Skillgrp_ClassicAden.dat"
+      "Sha256": "CC94D6C49CC3C9F94045CA1B6B44FAD90228F08DB1F60B7F4FD1B60B3E896FDE",
+      "Size": 509488,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.114-arcana-burst/system__pl__Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/character_style_ClassicAden-pl.dat",
@@ -2376,5 +2376,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "i86A8Jc7Kb2Yco7Mr\u002Bq5ICuF052cBjcCqeNC491Rl67rEi1E8kp3eYSqZGy\u002BeAk8vc6RLS7VVzJgrfZZA/Mz7A\u002BANXUfJmDVnoY5I5hzpzFhhLwIg2c5iblv35zSp2fNm8dh43PoO8K54WEjkVY4zhCNa/pOD0OUkTGxVhezaLhAQE9n1hEfARkeu1uhlP3DKUcKeIEa\u002BCJCjjnm\u002BEs/T8cpJP5JBwyqNCnM\u002BW13VfbdpIBVT1O3BeiHn5rvXFOQvv3xSiuKWZBfVJO7xFOUMb2TzQ6tMZU00/ONFLJ9B779DfI87DPM0TN\u002BLGllfGeYc/TDN/LYWouVT8Wuf\u002BWpaKsQsfcUJ4aCAdY/kOeIZq/qjyPG7pQ9KKlLJBwGIe9dRnP/Z6/\u002B0FRtTXTP5Oi9BxW6vY735LiigWVgr02MIgM8rpk7cK20HPUSXdyKBRDpSz5Jvgh5JKxrKZLMMwhz0vPLiBcF73ozz2OX2PCWL/blfCv2VAvbhXATe2qwnZq2"
+  "Signature": "racLi65trjMtJSaIp0hhW/SWXUnWPwFVq8dFaQT4zCGwaGhHg4wieYG7J0LEb2yx8ZgMixojHhsWWRBpqdNVWNisG4QYv1pQckXVXrCkUas11Irn7oqjtb38vYG6ifPc4cyJkpjW\u002BJc4FDMeGDTQfQyZTQ7ktnLZotDo3MCRXWbJHGNmjIgAoluT8gQaD5DUu4ZcSbISHEVqq5B2Jz/0nqiuJb4S5ZrIrjCogP5Knody4fYyLZzB/m98Hm/0CwxOcFSqFqnWBnkpcYdVVryERc9YZ2dJaig5n2gFQo56\u002BpCnGOf4juoU1l9u7y3wnzEZAj\u002Bq/oH/0VvoyplfdHisijwH\u002BI7P0o/Mt3Q\u002BGclTTXTL2SUbbuHVWN5645h1dI6jTU51YcpYDiEvxGJqtjf\u002B\u002BzGTBZMPKngT87UFZ7w3uwITIUsWP\u002BiCDj3bWP0Zm5GM1x6UqStPY4vMroe7j94EMm44pLOfdpTNtoiqG1on\u002BmUUK/yHTraSypl1wn0De2Ba"
 }
