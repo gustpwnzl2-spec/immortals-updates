@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.112",
-  "ManifestId": "celestial-1.0.112",
+  "Version": "1.0.113",
+  "ManifestId": "celestial-1.0.113-special-craft",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -1714,9 +1714,9 @@
     },
     {
       "Path": "system/es/PurchaseLimitCraft_ClassicAden-es.dat",
-      "Sha256": "1703BC559D2F38C25D91495334F3FB2AA77D89CD7B0F4962DFD17029028F4B9F",
-      "Size": 25776,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/6f1ca16a633d3d3350c384eabe436a366221e4d8/celestial/assets/1.0.112/system/es/PurchaseLimitCraft_ClassicAden-es.dat"
+      "Sha256": "8E4D6C85B037216C2996F430873988062400251852A65A6BD1E99BB9132567C2",
+      "Size": 1072,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.113-special-craft/system__es__PurchaseLimitCraft_ClassicAden-es.dat"
     },
     {
       "Path": "system/es/Weapongrp_Classic.dat",
@@ -1780,9 +1780,9 @@
     },
     {
       "Path": "system/eu/PurchaseLimitCraft_ClassicAden-eu.dat",
-      "Sha256": "277B86C7A66CBF338A9925530A0A14198B32447D564DF11854F5D492765EDEE1",
-      "Size": 25136,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/6f1ca16a633d3d3350c384eabe436a366221e4d8/celestial/assets/1.0.112/system/eu/PurchaseLimitCraft_ClassicAden-eu.dat"
+      "Sha256": "34C28D245E87CCDF97CE3F7F0C8F15A38039AA1CCE024B4FDD0ABA9E11237ADF",
+      "Size": 1072,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.113-special-craft/system__eu__PurchaseLimitCraft_ClassicAden-eu.dat"
     },
     {
       "Path": "system/eu/Weapongrp_Classic.dat",
@@ -1846,9 +1846,9 @@
     },
     {
       "Path": "system/pl/PurchaseLimitCraft_ClassicAden-pl.dat",
-      "Sha256": "56E7F76B7A60C038D81D072A93107BDC2C2C25A02BD06E7BFF5FA3D4737FB0AC",
-      "Size": 27568,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/6f1ca16a633d3d3350c384eabe436a366221e4d8/celestial/assets/1.0.112/system/pl/PurchaseLimitCraft_ClassicAden-pl.dat"
+      "Sha256": "4BAE03711FA6B7B1D0A90E223FD669FFF0A63224840C61142607216BE8823AE8",
+      "Size": 1200,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.113-special-craft/system__pl__PurchaseLimitCraft_ClassicAden-pl.dat"
     },
     {
       "Path": "system/pl/Weapongrp_Classic.dat",
@@ -2376,5 +2376,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "ugh7G3QPRL2wCT1o\u002B7HvkwoP0LtWzejNtA1Hv0lL0651oMmhD6mwpKcE\u002BLhLjcDDxlbnw78wHbR1XUp\u002BxE5YiMVw1XGezpf3Bt72A7tGw8Pe8R9KwN4LM81KzMFh6l5H2NWU49bW\u002BP9ILtFEXf1FsCopnstRFUCuau2nuB0O729Jc\u002BxmVW2E9e0pjh/qyueJVJmAwNt\u002BXpJXUS2GTxyKGAnTYlpH8P4bDNUkie0a\u002Bq8SGxCStj2nhBjpcwttq5rCrWQtuXyvM5uaSxkuyWSTtB2CnvAvnJvC6q429C\u002BJH7SFG1qRaPXcwOwn9CzeQcu4DkkmKJGVD9zTSzDMyaeLuDmA9ljm0WPoJLUu0V\u002B/prpM5bBYsBHh1w5ipyMG6/0LbGGBX6AYHMVn9wl357sXB7OyUsjboVMarXqloLElxWoFjnAx\u002BzbEYAodSC3qzp1YCRo0s\u002BRyj0gkO6Oel7O9OqNoNoyYcGwyAuE3e9mPJvAtFeP5WqcNT8VjM5/EbXQ7"
+  "Signature": "i86A8Jc7Kb2Yco7Mr\u002Bq5ICuF052cBjcCqeNC491Rl67rEi1E8kp3eYSqZGy\u002BeAk8vc6RLS7VVzJgrfZZA/Mz7A\u002BANXUfJmDVnoY5I5hzpzFhhLwIg2c5iblv35zSp2fNm8dh43PoO8K54WEjkVY4zhCNa/pOD0OUkTGxVhezaLhAQE9n1hEfARkeu1uhlP3DKUcKeIEa\u002BCJCjjnm\u002BEs/T8cpJP5JBwyqNCnM\u002BW13VfbdpIBVT1O3BeiHn5rvXFOQvv3xSiuKWZBfVJO7xFOUMb2TzQ6tMZU00/ONFLJ9B779DfI87DPM0TN\u002BLGllfGeYc/TDN/LYWouVT8Wuf\u002BWpaKsQsfcUJ4aCAdY/kOeIZq/qjyPG7pQ9KKlLJBwGIe9dRnP/Z6/\u002B0FRtTXTP5Oi9BxW6vY735LiigWVgr02MIgM8rpk7cK20HPUSXdyKBRDpSz5Jvgh5JKxrKZLMMwhz0vPLiBcF73ozz2OX2PCWL/blfCv2VAvbhXATe2qwnZq2"
 }
