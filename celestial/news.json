@@ -1,5 +1,30 @@
 [
   {
+    "id": "celestial-1.0.111",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.111 · Balanceamento e Ornaments",
+    "description": "Ajustamos habilidades, requisitos de aprendizado, alcance, recarga e efeitos de várias classes. A HP Potion automática passou a usar intervalos de 100 ms. O painel Ornaments ganhou Dark Star Armor e Cloak nas paletas branco e dourado e preto e dourado, além da Lindvior Outfit Robe. Cada uma das cinco aparências custa 1 Adena para registrar.",
+    "date": "2026-12-06",
+    "order": -34
+  },
+  {
+    "id": "celestial-1.0.110",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.110 · Hunters PvE e Hunt Pass",
+    "description": "As 15 armas Hunters PvE usam encantamento grau B, dão +3% de dano PvE e +10% de EXP e SP, e podem ser anunciadas no World Market. No Special Craft, procure All Weapons/Armors e Weapons PvE. Cada arma custa 25.000 L-Coin e 30 milhões de Adena. O Hunt Pass agora tem 100 etapas em cada trilha.",
+    "date": "2026-12-06",
+    "order": -33
+  },
+  {
+    "id": "celestial-1.0.108",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.108 · Eventos, interface e progressão",
+    "description": "As inscrições de TvT, CtF e Deathmatch foram integradas ao painel de eventos, com premiação em Immortals Event Coin. O Celestial Settings está no Alt+B, e o Alt+X foi reorganizado. Atualizamos a progressão de Ability Points para Warrior, Guardian e Oracle. Flame Cube e Cake foram liberados no World Market.",
+    "date": "2026-12-04",
+    "order": -32
+  }
+,
+{
     "id": "celestial-1.0.107",
     "category": "atualizacoes",
     "title": "Celestial 1.0.107",
