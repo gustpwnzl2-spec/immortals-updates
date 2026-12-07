@@ -1,5 +1,21 @@
 [
   {
+    "id": "celestial-1.0.116",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.116 · Tooltip com Shift",
+    "description": "Passe o mouse sobre um item do inventário ou um item equipado e aperte e solte Shift para fixar o tooltip. Shift + clique esquerdo continua abrindo o menu normal do item.",
+    "date": "2026-12-07",
+    "order": -36
+  },
+  {
+    "id": "celestial-1.0.115",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.115 · Capas e Hunt Pass",
+    "description": "Corrigimos a exibição das capas Dark Star branco e dourado e preto e dourado. Ajustamos os nomes do bilhete de reset do Hunt Pass e dos Flame Cubes Lv. 1 e Lv. 2, além de oito ícones de magia nos tooltips.",
+    "date": "2026-12-07",
+    "order": -35
+  },
+  {
     "id": "celestial-1.0.111",
     "category": "atualizacoes",
     "title": "Celestial 1.0.111 · Balanceamento e Ornaments",
