@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.118",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.118 · Bosses e Dolls",
+    "description": "Corrigimos os teleportes de Turek, Ragoth e Flamestone Giant. O mapa mostra como mortos os bosses fechados na primeira fase. A atualização também inclui ajustes nas Dolls, no Mass Enchanting e no painel de Drops e CC Damage.",
+    "date": "2026-12-08",
+    "order": -37
+  },
+  {
     "id": "celestial-1.0.116",
     "category": "atualizacoes",
     "title": "Celestial 1.0.116 · Tooltip com Shift",
@@ -38,9 +46,8 @@
     "description": "As inscrições de TvT, CtF e Deathmatch foram integradas ao painel de eventos, com premiação em Immortals Event Coin. O Celestial Settings está no Alt+B, e o Alt+X foi reorganizado. Atualizamos a progressão de Ability Points para Warrior, Guardian e Oracle. Flame Cube e Cake foram liberados no World Market.",
     "date": "2026-12-04",
     "order": -32
-  }
-,
-{
+  },
+  {
     "id": "celestial-1.0.107",
     "category": "atualizacoes",
     "title": "Celestial 1.0.107",
