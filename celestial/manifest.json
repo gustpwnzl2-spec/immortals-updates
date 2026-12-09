@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.118",
-  "ManifestId": "celestial-1.0.118-consolidado",
+  "Version": "1.0.119",
+  "ManifestId": "celestial-1.0.119",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -2671,10 +2671,28 @@
       "Sha256": "30970A887932F14108DF1612CC40CC90008D70DFDD21B112C84B2A11BDAC55C0",
       "Size": 14807729,
       "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.118-consolidado/system__pl__ui7.ugx"
+    },
+    {
+      "Path": "system/eu/MissionLevel_ClassicAden.dat",
+      "Sha256": "79B5F7BE9A166CC332F21D62EBB14E462721DC7B4C2E11084A7074CA29AE63C5",
+      "Size": 1968,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.119/system__eu__MissionLevel_ClassicAden.dat"
+    },
+    {
+      "Path": "system/es/MissionLevel_ClassicAden.dat",
+      "Sha256": "79B5F7BE9A166CC332F21D62EBB14E462721DC7B4C2E11084A7074CA29AE63C5",
+      "Size": 1968,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.119/system__es__MissionLevel_ClassicAden.dat"
+    },
+    {
+      "Path": "system/pl/MissionLevel_ClassicAden.dat",
+      "Sha256": "79B5F7BE9A166CC332F21D62EBB14E462721DC7B4C2E11084A7074CA29AE63C5",
+      "Size": 1968,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.119/system__pl__MissionLevel_ClassicAden.dat"
     }
   ],
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "O8lYgLMSNmOndpXVdAWXxHQErOGCkZghADj1xeZh4GOQhNMwle2ml9i2lBOmGM\u002B1ezHXMprB\u002BPgOpSt2D1\u002BNfm\u002BAn5Gf46dPcHpaMNY008iw8PjSwDnZc7Ab\u002BlQVkQt2c0zW4fEcvH67GmvgKy/m8DPXDhzdlnEtcdWgRf3UjBZU0XCg3C4C\u002B\u002BX2942Ytus2L1X7DG5OGzvgCZ8NOfv367DcE0jzk3veXozWJk6G5e5wTiaSzIm9xFUDdWyx2SK2CzuYHZwZhwBsjp\u002BlPn7yBN3QFNujYX5QvXAYy7gL//0gfFUQVZ9VCHpWGkiQVk3/xfPPcVZA3D40EzwFjGZhMsm\u002Bb5Oo/ldKDgWpfz/MkxXE9SO8an/bH3Lp3nbDEiFutGt4M\u002BqofsQzHrifTXsAChljUkHEFBlSSQbuNaF9nOzyFvaz00zDtxWlmSmvmek594jH9nC5uj1/sH1qB\u002B88MelfZ3\u002BHaFQX06Bz\u002BHER4mFXxMAVMILyrdLvxwExk1L5"
+  "Signature": "hgDGNmt3ftXn5mGKSqwFFzg1B42HUbyLhbAru1J3DRksgIHwPy/fqiUjEcu55JaK/gEgtdozkoUh1Umr1WMMUa2xFih0NKuB3jNDUgDoVr2YxrrG1Y\u002BcWk4k1\u002BoBvs5V8/sTtSVhIWCEU8iHsRpz0Ql0EhWMuVj13mtWpx\u002BzrCJunnCutI2fYttBl\u002BkNYiMrLs8caP0U\u002Bul8RE2GxmcynndHn4pw19N38ap1SpBVZMnZkoCK3jhnfUxouUmH0Lxi1Cgr2J3mJoPeTvClLSqsFTgN9ZZ9ptyw53bzDuBKIA5C501fAOrjOWpe9OfQLa\u002B8iOoCVBmc\u002Bd3VOD96snxYGxWr0GrbGOvZBgDy1ZGS8ztmvP9nBXYyoCZkEkKB1cs9BwtLZDPqgGWMK6zprRZ3hMAaW\u002BBHK8yqKgTSwMTHjEVqI7uf1F5EUyoxYxJ6I2Qg50i1EkLKMeaJDCa\u002B4VVozD7UPIYs6EQAI1J78jGTC1dh7NKYmG\u002BCRpbUI4wtC1P\u002B"
 }
