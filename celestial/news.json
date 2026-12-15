@@ -1,5 +1,37 @@
 [
   {
+    "id": "celestial-1.0.124",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.124 · Leviathan e Emerald Nymph",
+    "description": "Durante os testes, cada visual completo custa 1 Adena na aba Ornaments. Com a armadura equipada, dê dois cliques no peitoral comprado para ativar o visual. Repita para desativar ou use o outro para trocar. Os atributos continuam sendo os da sua armadura.",
+    "date": "2026-12-15",
+    "order": -41
+  },
+  {
+    "id": "celestial-1.0.124-1",
+    "category": "atualizacoes",
+    "title": "Offline Play e coleta automática",
+    "description": "Use o Offline Crystal para liberar 12 horas. O botão do Auto Hunting fica vermelho sem saldo e verde com tempo disponível. Com a caça automática ligada, clique em Enable Offlineplay para conferir o tempo restante antes de confirmar. O Auto Loot fica ativo para todos.",
+    "date": "2026-12-15",
+    "order": -40
+  },
+  {
+    "id": "celestial-1.0.124-2",
+    "category": "atualizacoes",
+    "title": "Bosses e DKP Warehouse",
+    "description": "Equipamentos e drops comuns dos bosses vão para o DKP Warehouse do grupo do líder da CC vencedora. Sem CC, a prioridade é do grupo do líder do clã, seguido pelo do líder da party ou jogador solo. Confira o grupo antes da luta. Sem grupo elegível, não há entrega individual. Caixas e fragmentos pessoais dos bosses de campo continuam individuais.",
+    "date": "2026-12-15",
+    "order": -39
+  },
+  {
+    "id": "celestial-1.0.124-3",
+    "category": "atualizacoes",
+    "title": "Loja, inventário e configurações",
+    "description": "Veja seis destaques na página inicial da L-Coin Store, incluindo Cloak of Protection e Dragon Belt Pack. A aba Ornaments também tem novos efeitos de abate. O inventário permite excluir até 10 itens por vez e o Game Config reúne os ajustes em cinco abas. Esta versão também inclui Safe Farm e ajustes visuais do anão mago.",
+    "date": "2026-12-15",
+    "order": -38
+  },
+  {
     "id": "celestial-1.0.118",
     "category": "atualizacoes",
     "title": "Celestial 1.0.118 · Bosses e Dolls",
