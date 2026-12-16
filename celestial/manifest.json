@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.124",
-  "ManifestId": "celestial-1.0.124",
+  "Version": "1.0.125",
+  "ManifestId": "celestial-1.0.125",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -1438,9 +1438,9 @@
     },
     {
       "Path": "LauncherUpdate/AtualizarLauncher.exe",
-      "Sha256": "3FE6CE4B29AD0931C4EF6AD7D2E6C394444C9DAF76B15DD77A8A664DB7E17DCD",
-      "Size": 89795004,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/32594ba900345de0dc46b4a4d1504eec83119717/celestial/assets/1.0.104/LauncherUpdate/AtualizarLauncher.exe"
+      "Sha256": "2573FE35E8E653DBF88BB859D792D631141CFD18B4B5B4C9B7343470097625D5",
+      "Size": 89824704,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.125/AtualizarLauncher.exe"
     },
     {
       "Path": "SysTextures/CelestialStoreSlots.utx",
@@ -2868,5 +2868,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "J\u002BUTXE5IRcdN5JfJxhIkH8D0qYETE0Fp/tuHp9\u002Bs/mhKW03hhYWqJSedHvyyfhggPC\u002Bqsfv96WOmmHzACxbz8G/JONMruXzhecNdIz3oI48vCogMhhe9on3LeDvuKEqNREs47Ekrf2N66C4pDDCvxIWD7kvkuosmBG9NxOan/idQK78m49lomHUgz48m4aSkyWfeYQWWux6bBjliXtSmRfILmcAL8BA08QbUZSsrgplzcKRrls/Cq6rM/R4bhe5178mqS7IqwwfhIFsVCVONp6SRzNxt0lUgM/mF4KCFRaJVWwoDZ1Fs1JuFKJpFP8Mj1BPUyJCws5HYDYucDjHtCGhh7yPfi6jQyjToj54tV0\u002BH53rjaVkWzP3e62ahE7ViGUqUAzO1hYhK7yVzVOFTAq8rVY2vMCfyQUN1WUE9BwKXDwzgOAhH4Dp8fzUoq2PcEmfVUgSPfDohJPcQE\u002Byz/ar0PXrRNX\u002BOsfwmUnPPSjKuMzyeHDKpthV4\u002BcH\u002BSRMT"
+  "Signature": "Ty0ENGwO1qOwEYR4Tn5vOpLpLDyAY7qJAvfJA4bw7Da5UjBSYnG4NjjomKlywQG8Gj8vp4mz7ZUG6\u002B48Pgrl0HvbcILZIlHky7JfnluAwE6\u002Bg5HCGhB7oO5iNPQ0RuFdeF\u002BNStW9BsvQfneMKchZeCUZSLxVa7dBEEYilnbDhVtqw1NlaWegAU3LETF0xSRtcdKwcxYmxEp4OTI9PYUwyKz9yGqSG9ofSygb5FGQtR\u002BzezQOwYzh9fKWxg2BKd2sKFy2UwPXrmkitJ8t8iP2R59sDA5R4ZnF24vWVlUwdcPLk30pXuX6jwaB/kfIsP0KIvZiyn58bS9tWNOvyLGPgQy8uPbM8cWG3GYdc694n2aKDVjorwtEXyOmpNjtQqA6ffIjDpHKl2yRxA5n1T0V0OVLndCi0DUQCbCoGEuhfCJAnTMuwT3J6tdtqZi7YGqOpsFJU9fYhJ4B\u002BHHnn92J/Uv8KcrE\u002BKOq0X9BA2p47utTI2n5ba/x5ftMzEhPGMJd"
 }
