@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.126",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.126 · Your Next Quest",
+    "description": "Finished a quest but need a few more levels to start the next one? Check Quest Notification to see the next quest, where to go and the level you need. For example, 57/58 means you need one more level to start Memory of the Glorious Past in the Plains of Glory. The counter updates as you level up and returns when you log back in. This guide covers the main questline through War-Torn Plains.",
+    "date": "2026-12-16",
+    "order": -42
+  },
+  {
     "id": "celestial-1.0.124",
     "category": "atualizacoes",
     "title": "Celestial 1.0.124 · Leviathan e Emerald Nymph",
