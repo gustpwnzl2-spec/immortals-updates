@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.125",
-  "ManifestId": "celestial-1.0.125",
+  "Version": "1.0.126",
+  "ManifestId": "celestial-1.0.126",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -220,9 +220,9 @@
     },
     {
       "Path": "system/eu/NewQuestData_ClassicAden-eu.dat",
-      "Sha256": "1085BE0F47CDB16463D74FC6CD529C4B7F44E1B1EBB0BF52C6CDFC92901AD93B",
-      "Size": 10800,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__eu__NewQuestData_ClassicAden-eu.dat"
+      "Sha256": "5FF6A17A026018B8AF0CEDFEFB5B15505D7399C7E63D09E942C0FBA88CFE02E5",
+      "Size": 11440,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__eu__NewQuestData_ClassicAden-eu.dat"
     },
     {
       "Path": "SysTextures/sp_32b_01.bmp",
@@ -2728,9 +2728,9 @@
     },
     {
       "Path": "system/es/NewQuestData_ClassicAden-es.dat",
-      "Sha256": "B560C0F27BDB08A7EC83A2393C25CA6CE7A469EFC140F73E1FF6652EE1C78B86",
-      "Size": 11312,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__es__NewQuestData_ClassicAden-es.dat"
+      "Sha256": "5B2680E1F433F3000EDD11159C87B898646E821B8A0BE1F26BEEBC21DB76B1FC",
+      "Size": 12080,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__es__NewQuestData_ClassicAden-es.dat"
     },
     {
       "Path": "system/pl/ClassInfo_ClassicAden-pl.dat",
@@ -2752,9 +2752,9 @@
     },
     {
       "Path": "system/pl/NewQuestData_ClassicAden-pl.dat",
-      "Sha256": "1CA22578517582DDD6933851970C7A0B91828AB5AD80597FCA77A306915A36DC",
-      "Size": 12208,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__pl__NewQuestData_ClassicAden-pl.dat"
+      "Sha256": "4AD139E9EA117A8ACC7EC6B9CA7C90FF8CABFB4ACBED50F88B603D4BA81E82A2",
+      "Size": 13104,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__pl__NewQuestData_ClassicAden-pl.dat"
     },
     {
       "Path": "SysTextures/CelestialDwarfMystic.utx",
@@ -2868,5 +2868,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "Ty0ENGwO1qOwEYR4Tn5vOpLpLDyAY7qJAvfJA4bw7Da5UjBSYnG4NjjomKlywQG8Gj8vp4mz7ZUG6\u002B48Pgrl0HvbcILZIlHky7JfnluAwE6\u002Bg5HCGhB7oO5iNPQ0RuFdeF\u002BNStW9BsvQfneMKchZeCUZSLxVa7dBEEYilnbDhVtqw1NlaWegAU3LETF0xSRtcdKwcxYmxEp4OTI9PYUwyKz9yGqSG9ofSygb5FGQtR\u002BzezQOwYzh9fKWxg2BKd2sKFy2UwPXrmkitJ8t8iP2R59sDA5R4ZnF24vWVlUwdcPLk30pXuX6jwaB/kfIsP0KIvZiyn58bS9tWNOvyLGPgQy8uPbM8cWG3GYdc694n2aKDVjorwtEXyOmpNjtQqA6ffIjDpHKl2yRxA5n1T0V0OVLndCi0DUQCbCoGEuhfCJAnTMuwT3J6tdtqZi7YGqOpsFJU9fYhJ4B\u002BHHnn92J/Uv8KcrE\u002BKOq0X9BA2p47utTI2n5ba/x5ftMzEhPGMJd"
+  "Signature": "WzBGrgdi3ZcYo/7VKqnTTWSKyZXd6H4LaOd\u002BlPEDd0e1oUUoIZvMXZDzYW0SCnlZvEp1ulOQTq7v5PrP4PkaXfC23wROjZAWwidjc6lrnjrWTb4wp1NiuAjr\u002B9/9EITaVm6HSyNASMdsRzavvhKjGYSdxAWv6oiOaK\u002B0Z8kzfCgOFDJO9FfFzqplxDG3V4Fn4oIti253xCsn6zaR/HIy6gdKFvheSPCoRciFO9zBijrtd/wCcPKU2f8LZ11DG8VQ\u002B9JtauL56ptISPmN24tF0AX2FA8LgB6IX80dOC84ubjo5D2hQvvK8PxDPn\u002BM30HxLeO3OP1MUXx7CkRe\u002B4kU493QchmGB/uH9dHwDWRWlV1PTpxNjga0VaPvb6L6gsG4NX5M3abOrrSyOqncysCQFeyr0EkqqsWnv7D1p\u002B5zvb1usQGObxeQFoLd1E4OKCdZEEBhJo8vgyIVkEgMuRdoxmslzdF06CAojjhkES1aJ7i3nwaMb8PGihA3vMzXQD7J"
 }
