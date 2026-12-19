@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.128",
-  "ManifestId": "celestial-1.0.128",
+  "Version": "1.0.129",
+  "ManifestId": "celestial-1.0.129",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -2146,9 +2146,9 @@
     },
     {
       "Path": "system/es/ArmorGrp_Res.dat",
-      "Sha256": "133DFEEC7C2C99C342D7094773E227441843A091872A5E3B954B23CB8401CAB9",
-      "Size": 170288,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__es__ArmorGrp_Res.dat"
+      "Sha256": "5428D745E0389EAE5FA892ABD9950DF8BBE282985A12AA38ED8C827EFE55CA9C",
+      "Size": 170416,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.129/system__es__ArmorGrp_Res.dat"
     },
     {
       "Path": "system/es/Armorgrp_ClassicAden.dat",
@@ -2224,9 +2224,9 @@
     },
     {
       "Path": "system/eu/ArmorGrp_Res.dat",
-      "Sha256": "E0F85BC6AD992DE93C2664817D07ED4FAB5C7C20D9538207095DF3C78DFE37DE",
-      "Size": 181808,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__eu__ArmorGrp_Res.dat"
+      "Sha256": "11F56A5C74D038DB0C2975166E64A7BBD5C39ABC04B1207E59BBB072540BC1AE",
+      "Size": 182064,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.129/system__eu__ArmorGrp_Res.dat"
     },
     {
       "Path": "system/eu/Armorgrp_ClassicAden.dat",
@@ -2302,9 +2302,9 @@
     },
     {
       "Path": "system/pl/ArmorGrp_Res.dat",
-      "Sha256": "9AD997F07603D69E7014CB1C3379ECCB21F87E06EB79F4A0DB36FB3A73A8B7B8",
-      "Size": 170288,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__pl__ArmorGrp_Res.dat"
+      "Sha256": "097F36F8C784DB7B67FA3DA411390FE39569438518D0886F460D74A0EE170812",
+      "Size": 170416,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.129/system__pl__ArmorGrp_Res.dat"
     },
     {
       "Path": "system/pl/Armorgrp_ClassicAden.dat",
@@ -2892,5 +2892,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "P465HRhJd39neTllsnU7s4DZ7WyNn8YDWZ9hIwPausxsEpYdQp70wvT\u002BXweZN9N2KNPaaGvp8kku2rePEnZBNRib21tr63I7XfmX9C1N\u002BMpKFDTzUT5djxpAsBO9qrzcmYMOiBcej/B6Sn4AW\u002Bt/fEp/lNdjA0Oe06n3nCvk2kcK/bT/CXGOl8De3UAhfRuvN0bgHJahY3HBgW7c3B6KacWiCEKeZU/SVcyAsXBGQt0a\u002BTN37tKwkkcLbTeAoMR/Vf015J7R7iyjwB3woJlGuJDi4UURWWgNjQuI/o5a4W5Jbdvq8\u002BRpRTcf59sCRz1ZctE9/GUvgWirshsMDorwMB0Wb1Z/Gno\u002B7SNW8qfyE/\u002B2Uv5ScQ\u002BraG8Urx8otJyW3bLu7ZxeXva5JYBnncn7a\u002Be/caXaw546Kilh8cASX/BytC\u002B6XBl7puNu1bmhh4trDw6ybcws0lZzcJU7nz7JiHM3cmAAnlJsmTVZGvWl71VtrIHNmjCYo4pALW3v8vV2"
+  "Signature": "BFHzjfHUoevcjftFpp4404Enf1MV15K57zXcZK9V/dyeZa9CZtxzp2AcDQjUNAhBcXnhqdqSr8AFkhkB4L5MAVM8OZWb\u002Bl9KATZwy/TabAuEuN5yeBsvoPQ4lMpeVnaZN/7flV9N\u002BtUBALUdhx1UdkNiwDVNf9JovpmEwwp890a2XfM53AqhORO5OJjteIo4oTMX57cJyzLmcUMyiBed5ZM\u002BxZuyigQEkObKauMYRHUn9znezlaG61A2eblAYIKNE9lEO1NErjXwavAALXKcm6Bz3/rpbUfo7xWuc\u002B7cNvaCk8JaOtnC/lVMy6KeVBtKJAmz9N84BycXKqZHY76noI1xFBF8fQpwJ1fs5Pd2hBoUWN4EdHwwaVkBtaEtKtY0IPyLSfMGTn5kEADF4lG8rWhYT1IylUQ/aCRec2sjFloFD2TY/iXrs051nuMg9AuGljqpinw\u002BfaO51V0p5TMZEogrMIxJ3PeGAP1wso0xNtk3N8LiX5N4DbZ2wJl6NB/u"
 }
