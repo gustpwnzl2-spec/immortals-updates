@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.129",
-  "ManifestId": "celestial-1.0.129",
+  "Version": "1.0.130",
+  "ManifestId": "celestial-1.0.130",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -220,9 +220,9 @@
     },
     {
       "Path": "system/eu/NewQuestData_ClassicAden-eu.dat",
-      "Sha256": "5FF6A17A026018B8AF0CEDFEFB5B15505D7399C7E63D09E942C0FBA88CFE02E5",
-      "Size": 11440,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__eu__NewQuestData_ClassicAden-eu.dat"
+      "Sha256": "44F1BBCD897F15B2332CBC50A1FB826D39520B4E8E1FA3ECDAEB3F51446B612F",
+      "Size": 11824,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/093-system-eu-NewQuestData_ClassicAden-eu.dat"
     },
     {
       "Path": "SysTextures/sp_32b_01.bmp",
@@ -1342,21 +1342,21 @@
     },
     {
       "Path": "system/eu/ProductName_ClassicAden-eu.dat",
-      "Sha256": "A8663C077C5F133C3669726E0D292EE756A269718F53F202361B0F377F8959C5",
+      "Sha256": "EDEA24DBAC1BD3564AC2D869B9AC4D7C4F4879C5CD48D7EBB102F2647E423A65",
       "Size": 1200,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.124/system__eu__ProductName_ClassicAden-eu.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/097-system-eu-ProductName_ClassicAden-eu.dat"
     },
     {
       "Path": "system/es/ProductName_ClassicAden-es.dat",
-      "Sha256": "A4D0E3C45A079F413561C8A7F887809B4C4EA028C08585087B88268A63D43AA6",
+      "Sha256": "09FB6940600A027CC7BFF01F5715DDABB79006CE04E2180B2C75B1EB311690E0",
       "Size": 1072,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.124/system__es__ProductName_ClassicAden-es.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/071-system-es-ProductName_ClassicAden-es.dat"
     },
     {
       "Path": "system/pl/ProductName_ClassicAden-pl.dat",
-      "Sha256": "95DD3891A3FF52560E728949552910FCDBBCB0522FE1A81771F4277C1A8FC253",
+      "Sha256": "D809C47E650D8B961316602E5348665A97B3477092C6218419E8814DEC073113",
       "Size": 1072,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.124/system__pl__ProductName_ClassicAden-pl.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/123-system-pl-ProductName_ClassicAden-pl.dat"
     },
     {
       "Path": "SysTextures/CelestialTargetRow.utx",
@@ -1480,9 +1480,9 @@
     },
     {
       "Path": "system/es/Npcgrp_Classic.dat",
-      "Sha256": "096F7642104F57747507FE828CC8B1E06D560F4B13418F5D2DA818854745C559",
+      "Sha256": "86253B656A1CD4A0D95071F4EBB1BE5E117EFC836E467930A0DB8139C8365E5F",
       "Size": 165808,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/5a9dc71bff2ff34192722fd592612cbce8c82bbe/celestial/assets/1.0.107/system/es/Npcgrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/069-system-es-Npcgrp_Classic.dat"
     },
     {
       "Path": "system/es/Npcgrp.dat",
@@ -1510,9 +1510,9 @@
     },
     {
       "Path": "system/eu/Npcgrp_Classic.dat",
-      "Sha256": "45A19CA924724E33FC184D5FC17FBD09C6543F702A97C7ABCC3DAF4C0F7CA418",
+      "Sha256": "3DD0EDABFE723E64926EE0664706F83213BC1F3C5A6DB3F09565D13536D078BA",
       "Size": 165680,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/5a9dc71bff2ff34192722fd592612cbce8c82bbe/celestial/assets/1.0.107/system/eu/Npcgrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/095-system-eu-Npcgrp_Classic.dat"
     },
     {
       "Path": "system/eu/Npcgrp.dat",
@@ -1540,9 +1540,9 @@
     },
     {
       "Path": "system/pl/Npcgrp_Classic.dat",
-      "Sha256": "D23B716E70119CE9849498F9947AB4BCDCB697BEC0DDBF560FD6F442C34F7298",
+      "Sha256": "EADFEC48DB8F3ADD3A7ECC1B31A6407999A3FAC1327D6661806DF01D7931AB64",
       "Size": 165680,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/5a9dc71bff2ff34192722fd592612cbce8c82bbe/celestial/assets/1.0.107/system/pl/Npcgrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/121-system-pl-Npcgrp_Classic.dat"
     },
     {
       "Path": "system/pl/Npcgrp.dat",
@@ -1630,15 +1630,15 @@
     },
     {
       "Path": "system/Interface.xdat",
-      "Sha256": "1173BD3CE70DFB95B2A1151E56B77A1E338B0439CF88BEB5F273B7CE7C0B49FF",
-      "Size": 7832874,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__Interface.xdat"
+      "Sha256": "8030470EB5F01214A055D6B6FA8F630F9E2DA14532481023D00F10A953293BCE",
+      "Size": 7908833,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/051-system-Interface.xdat"
     },
     {
       "Path": "system/InterfaceClassic.xdat",
-      "Sha256": "3063E7BBF10DD486E1507832FBE2D3239C5E27F34B6D3A191042B9FD1A0012F1",
-      "Size": 8468984,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__InterfaceClassic.xdat"
+      "Sha256": "3F06AB70B813A1EE8BB8979DF909743CBEF4A7DCA833E1822B1F3C0B66F32AEB",
+      "Size": 8545119,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/053-system-InterfaceClassic.xdat"
     },
     {
       "Path": "system/pl/GameDataBase-pl.dat",
@@ -1666,33 +1666,33 @@
     },
     {
       "Path": "system/Interface.u",
-      "Sha256": "120AE78C513F817D8E0E50A9659D353B9515137B6C4B661C5D620E943BFFCFA3",
-      "Size": 18959805,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__Interface.u"
+      "Sha256": "4729E740793870F51C75E40DCF7A6954A0F460402308B9600BAA6974153DC833",
+      "Size": 24281272,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/050-system-Interface.u"
     },
     {
       "Path": "system/InterfaceClassic.u",
-      "Sha256": "ACD2CF7C4320B3B11003DE723FA5A3E74D753E981A60A8515B5283B7850F57FB",
-      "Size": 31744699,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__InterfaceClassic.u"
+      "Sha256": "87A544F243FF6C6D61DDC726415ABEE862455D4262E592ADC8B24FB49770939E",
+      "Size": 37157073,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/052-system-InterfaceClassic.u"
     },
     {
       "Path": "system/es/AdditionalItemGrp_Classic.dat",
-      "Sha256": "0187BAD49676D39B5A63EF8D6D98446ECBEFA9ED41D7A743CC83D7663D94000D",
+      "Sha256": "C075BAA0B481C80FE5EAA940BE965B356060AE51021088B89E888F9F82026A65",
       "Size": 35248,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__AdditionalItemGrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/054-system-es-AdditionalItemGrp_Classic.dat"
     },
     {
       "Path": "system/es/EtcItemgrp_Classic.dat",
-      "Sha256": "923DD3677E537ACDCC0095D88BC67B541F505B95CEFFFBA272E8A47843F007E2",
+      "Sha256": "A3A79A6399BC2A3BBF433B87DDB82C16B80F82ADA38BB30A4B41D17D7BEB73F8",
       "Size": 89520,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__EtcItemgrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/059-system-es-EtcItemgrp_Classic.dat"
     },
     {
       "Path": "system/es/ItemStatData_Classic.dat",
-      "Sha256": "FEC8CED33C1CB3F8A94473F6072EFF315D0C0B0B62D635DF9ECFC5089BE66F11",
+      "Sha256": "7DD51A84FD45C4B1478CD52347D6FD8E0DF44BC3DA51870B7B948DE146BFF67C",
       "Size": 55216,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__ItemStatData_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/064-system-es-ItemStatData_Classic.dat"
     },
     {
       "Path": "system/es/L2PassReward_Classic.dat",
@@ -1732,9 +1732,9 @@
     },
     {
       "Path": "system/es/item_baseinfo_Classic.dat",
-      "Sha256": "53771888B5A7FBB2A359D2CCA5BFD5EE8F082ADEC9E332AEDC42D01A09A703D1",
+      "Sha256": "A89A46616B1641A61E2727F02A55BF3D0EF918582533D9F61E60C50D3277ED66",
       "Size": 62768,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__item_baseinfo_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/077-system-es-item_baseinfo_Classic.dat"
     },
     {
       "Path": "system/es/variationdata_stone_ClassicAden.dat",
@@ -1744,21 +1744,21 @@
     },
     {
       "Path": "system/eu/AdditionalItemGrp_Classic.dat",
-      "Sha256": "0187BAD49676D39B5A63EF8D6D98446ECBEFA9ED41D7A743CC83D7663D94000D",
+      "Sha256": "C075BAA0B481C80FE5EAA940BE965B356060AE51021088B89E888F9F82026A65",
       "Size": 35248,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__AdditionalItemGrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/080-system-eu-AdditionalItemGrp_Classic.dat"
     },
     {
       "Path": "system/eu/EtcItemgrp_Classic.dat",
-      "Sha256": "4772F53C7B00E70DDEA8475856D3134A53318052C0872159CCF2060D20AD0EE2",
-      "Size": 89520,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__EtcItemgrp_Classic.dat"
+      "Sha256": "1AA07CBD9B16B80A98B86DE2BFD9C91ACDCF43D46B30712C3853BE44635866B2",
+      "Size": 89648,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/085-system-eu-EtcItemgrp_Classic.dat"
     },
     {
       "Path": "system/eu/ItemStatData_Classic.dat",
-      "Sha256": "FEC8CED33C1CB3F8A94473F6072EFF315D0C0B0B62D635DF9ECFC5089BE66F11",
+      "Sha256": "7DD51A84FD45C4B1478CD52347D6FD8E0DF44BC3DA51870B7B948DE146BFF67C",
       "Size": 55216,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__ItemStatData_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/090-system-eu-ItemStatData_Classic.dat"
     },
     {
       "Path": "system/eu/L2PassReward_Classic.dat",
@@ -1798,9 +1798,9 @@
     },
     {
       "Path": "system/eu/item_baseinfo_Classic.dat",
-      "Sha256": "53771888B5A7FBB2A359D2CCA5BFD5EE8F082ADEC9E332AEDC42D01A09A703D1",
+      "Sha256": "A89A46616B1641A61E2727F02A55BF3D0EF918582533D9F61E60C50D3277ED66",
       "Size": 62768,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__item_baseinfo_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/103-system-eu-item_baseinfo_Classic.dat"
     },
     {
       "Path": "system/eu/variationdata_stone_ClassicAden.dat",
@@ -1810,21 +1810,21 @@
     },
     {
       "Path": "system/pl/AdditionalItemGrp_Classic.dat",
-      "Sha256": "0187BAD49676D39B5A63EF8D6D98446ECBEFA9ED41D7A743CC83D7663D94000D",
+      "Sha256": "C075BAA0B481C80FE5EAA940BE965B356060AE51021088B89E888F9F82026A65",
       "Size": 35248,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__AdditionalItemGrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/106-system-pl-AdditionalItemGrp_Classic.dat"
     },
     {
       "Path": "system/pl/EtcItemgrp_Classic.dat",
-      "Sha256": "A7EF1F9B69104EEE588ED4D614AB41C4DD4312E119E0647E562452DEBB7F92D9",
+      "Sha256": "1DD650C0FF9FEDC4BF1AA26019DDB0FD54233FBFD562EA01DE6C0843AA5F7057",
       "Size": 89520,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__EtcItemgrp_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/111-system-pl-EtcItemgrp_Classic.dat"
     },
     {
       "Path": "system/pl/ItemStatData_Classic.dat",
-      "Sha256": "FEC8CED33C1CB3F8A94473F6072EFF315D0C0B0B62D635DF9ECFC5089BE66F11",
+      "Sha256": "7DD51A84FD45C4B1478CD52347D6FD8E0DF44BC3DA51870B7B948DE146BFF67C",
       "Size": 55216,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__ItemStatData_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/116-system-pl-ItemStatData_Classic.dat"
     },
     {
       "Path": "system/pl/L2PassReward_Classic.dat",
@@ -1864,9 +1864,9 @@
     },
     {
       "Path": "system/pl/item_baseinfo_Classic.dat",
-      "Sha256": "53771888B5A7FBB2A359D2CCA5BFD5EE8F082ADEC9E332AEDC42D01A09A703D1",
+      "Sha256": "A89A46616B1641A61E2727F02A55BF3D0EF918582533D9F61E60C50D3277ED66",
       "Size": 62768,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__item_baseinfo_Classic.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/129-system-pl-item_baseinfo_Classic.dat"
     },
     {
       "Path": "system/pl/variationdata_stone_ClassicAden.dat",
@@ -1876,57 +1876,57 @@
     },
     {
       "Path": "system/eu/L2GameDataName.dat",
-      "Sha256": "40DE36D5961F3A17D1B2095C887E6032F612828FA5C6363B3F6F7FA0A1FF4688",
-      "Size": 1073584,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__L2GameDataName.dat"
+      "Sha256": "4146145217E2009B334488ACD8D9B419203524F62F4434F61653E1317FB31AAF",
+      "Size": 1073840,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/092-system-eu-L2GameDataName.dat"
     },
     {
       "Path": "system/eu/ItemName_Classic-eu.dat",
-      "Sha256": "546E6AE71806C2038B6A5B0ECE5B11A47CC5BF9665FF2DA64E8850E4DA3C9F97",
-      "Size": 515376,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__ItemName_Classic-eu.dat"
+      "Sha256": "82D7E9164D5D9C480D5179C102EE6A929668E01ECCB86E4A6878D9C658A8527A",
+      "Size": 515632,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/088-system-eu-ItemName_Classic-eu.dat"
     },
     {
       "Path": "system/eu/ItemName_ClassicAden-eu.dat",
-      "Sha256": "66598202B549C25FB0B7FC1B511FFE86570DA9F6218F54D97C9BA780EF8D2AFA",
-      "Size": 642736,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__ItemName_ClassicAden-eu.dat"
+      "Sha256": "C1F5FF83292D74CBE4365C945D82BDAE1F366285E2BF88C74476E50646C10E86",
+      "Size": 642992,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/089-system-eu-ItemName_ClassicAden-eu.dat"
     },
     {
       "Path": "system/es/L2GameDataName.dat",
-      "Sha256": "F0A71621F996B119F313FFA5E5E1DB51205DDCF1193CDF6F86C1829064F4E0B3",
-      "Size": 1072176,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__L2GameDataName.dat"
+      "Sha256": "8459CF5291F398A9BA5B8A04FDDC188B3A983DF6B730ADA1D6C979F1CD98F59A",
+      "Size": 1072432,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/066-system-es-L2GameDataName.dat"
     },
     {
       "Path": "system/es/ItemName_Classic-es.dat",
-      "Sha256": "B727CD8D5CAC337EDE2BB950A2BE41530940067679D411DE270F329ADCBEF5D7",
-      "Size": 455216,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__ItemName_Classic-es.dat"
+      "Sha256": "B7CD6A6F224AE760634730BCA00C18D87BC8CBD8AA7B96B9D446AF42BA454DCE",
+      "Size": 455472,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/062-system-es-ItemName_Classic-es.dat"
     },
     {
       "Path": "system/es/ItemName_ClassicAden-es.dat",
-      "Sha256": "55F1955C963ACBBEE4C44C23EBD1A28455F00BD5FDBAFFF12541AA6EAE5D104E",
-      "Size": 670640,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__ItemName_ClassicAden-es.dat"
+      "Sha256": "18F47ACD648DA1F26E2D0AE0E8C2D041EF546A60970D5D8F0F1C08A81A61705F",
+      "Size": 670896,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/063-system-es-ItemName_ClassicAden-es.dat"
     },
     {
       "Path": "system/pl/L2GameDataName.dat",
-      "Sha256": "4409271118367EC1553AF1013A080CEE26AEF125FAC796D4FCBF16C60A07EFD2",
-      "Size": 1079856,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__L2GameDataName.dat"
+      "Sha256": "C315C8044961094B7CEDCF6497D9C5535DFCF8B3609D28FE6809030352EC18DF",
+      "Size": 1079984,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/118-system-pl-L2GameDataName.dat"
     },
     {
       "Path": "system/pl/ItemName_Classic-pl.dat",
-      "Sha256": "81BCFEA9742CA18169CD5E1A3CEDAFFD9B8C61D8F74322C444B598EC6116ED9A",
-      "Size": 455728,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__ItemName_Classic-pl.dat"
+      "Sha256": "5086693A45FAA6AEBCFA1E3ED741EC77AB2F0F9B4172106149B49F3A53A2F06F",
+      "Size": 455856,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/114-system-pl-ItemName_Classic-pl.dat"
     },
     {
       "Path": "system/pl/ItemName_ClassicAden-pl.dat",
-      "Sha256": "4931F4272B4C209B2B4186BEBFEEE72DA598D22858E3EB8035347C960F761D8A",
-      "Size": 780592,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__ItemName_ClassicAden-pl.dat"
+      "Sha256": "0FB0C1C59A913CED9B9461AA6B3850E8B18F4AC45BAE0183D8AB68CF319E9F20",
+      "Size": 780848,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/115-system-pl-ItemName_ClassicAden-pl.dat"
     },
     {
       "Path": "SysTextures/CelestialArcanaExpert.utx",
@@ -2140,9 +2140,9 @@
     },
     {
       "Path": "system/es/AdditionalItemGrp_ClassicAden.dat",
-      "Sha256": "F66E296397696D81C8A000780AB3B2032230A29D09BEF1F5C0F160B10A3113EF",
+      "Sha256": "2609F4A7AB696B27373B508A5F9158BBDCA26DB7C96A824E29496FE7B5DA4D24",
       "Size": 46640,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__AdditionalItemGrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/055-system-es-AdditionalItemGrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/ArmorGrp_Res.dat",
@@ -2152,21 +2152,21 @@
     },
     {
       "Path": "system/es/Armorgrp_ClassicAden.dat",
-      "Sha256": "A8008EFEECA064D960B90A1F0B1600D7DA9BAB2FC88F7F44CB0F99382418CB4D",
+      "Sha256": "17DD5AF567D266832F1DCF49F064046EA2851D22055E06ABA3D50A8202EAAEA5",
       "Size": 38448,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__es__Armorgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/058-system-es-Armorgrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/EtcItemgrp_ClassicAden.dat",
-      "Sha256": "6C029770B5CB6C29FA6D50792BE72E5070A23589DFEBBC96232BB29F0F0A4A17",
+      "Sha256": "34432F73FEB714F75E320D9FA5CAD7CB7002C8F624BA5802C6420C362E342FE0",
       "Size": 130864,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__EtcItemgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/060-system-es-EtcItemgrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/ItemStatData_ClassicAden.dat",
-      "Sha256": "0DD24254F68A2E1BD709AD4636420689625A4C8D5D38EC37AB6849C8DB57A00D",
+      "Sha256": "29104E987379ACF83A05F4BEFCBC9E68C232CD3E34DED014DB7905708EF970E0",
       "Size": 72112,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__ItemStatData_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/065-system-es-ItemStatData_ClassicAden.dat"
     },
     {
       "Path": "system/es/MSConditionData_ClassicAden.dat",
@@ -2182,9 +2182,9 @@
     },
     {
       "Path": "system/es/Npcgrp_ClassicAden.dat",
-      "Sha256": "CF7F44F2367F2DDE5E32A620592F6AA45C456F27EF4E27D150378574E9DFA23C",
+      "Sha256": "182029F937DD4565AF5F9F4FF6CB0D9FF83898E0D245690255EB8C2089B6A657",
       "Size": 250416,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.122/system__es__Npcgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/070-system-es-Npcgrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/SkillAcquire_ClassicAden.dat",
@@ -2194,33 +2194,33 @@
     },
     {
       "Path": "system/es/SkillName_ClassicAden-es.dat",
-      "Sha256": "381F7F8EF72ACCE53794CE608E757FF8DB731442DC5B3A2A30EFCFC197F95797",
-      "Size": 1063984,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__es__SkillName_ClassicAden-es.dat"
+      "Sha256": "F6A6F6077FEEF38BFE76637DE43F3922590B15F0586D285944C423D0BB305930",
+      "Size": 1064240,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/073-system-es-SkillName_ClassicAden-es.dat"
     },
     {
       "Path": "system/es/Skillgrp_ClassicAden.dat",
-      "Sha256": "C3DFB925214B7A661EA151DDBF1E36C5DA2CBF275FD13B71C8A054DF9CE90E2C",
+      "Sha256": "980F6D97CAA96200C60324F494681530A6EFD8138C28D147334DFFB524735F5B",
       "Size": 513584,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__es__Skillgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/075-system-es-Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/es/character_style_ClassicAden-es.dat",
-      "Sha256": "949F4C0C7AEFC255D23A0EBA4919144ECD9681CD960E1B0E8E6DE8C12CBC671C",
-      "Size": 5680,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__es__character_style_ClassicAden-es.dat"
+      "Sha256": "AB868C71A0E9908FCA098656548A29FD95A8AF4110DE038D6E21C53AEA0412D3",
+      "Size": 5552,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/076-system-es-character_style_ClassicAden-es.dat"
     },
     {
       "Path": "system/es/item_baseinfo_ClassicAden.dat",
-      "Sha256": "8B4AFC79F077569DE8C548B611618E580917EAF851DC4E1D7508729B5FE38E6C",
+      "Sha256": "D33C8C80873B8638053B841E263BE0096309EA9E4333B568D62C2EA8E7244D5B",
       "Size": 72496,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__es__item_baseinfo_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/078-system-es-item_baseinfo_ClassicAden.dat"
     },
     {
       "Path": "system/eu/AdditionalItemGrp_ClassicAden.dat",
-      "Sha256": "A7F6018E8ACE5F5ABE9259F73294DA82A6E221F42E750AD7A1322B9119436D44",
+      "Sha256": "B4952CA1EFA4C1FA83C4390609B0B5126BE5C99EE7175E734F46C413F4F4F662",
       "Size": 46768,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__AdditionalItemGrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/081-system-eu-AdditionalItemGrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/ArmorGrp_Res.dat",
@@ -2230,21 +2230,21 @@
     },
     {
       "Path": "system/eu/Armorgrp_ClassicAden.dat",
-      "Sha256": "D12BA53100E39F4D31E59D80B17C45878E29C201917A0E964E194F5A5D9FCDDE",
+      "Sha256": "CA14934BA50D5EEB24FE8DEB93FEB9215B201F6A7B3D201CB4FA715A47176E2E",
       "Size": 39216,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__eu__Armorgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/084-system-eu-Armorgrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/EtcItemgrp_ClassicAden.dat",
-      "Sha256": "3ABD811BB07636ACB4AD97851D87615EA9A10014C860F33E6179AB04BC57C364",
+      "Sha256": "67629836050F1D1CDC867C2A7B53AE31FF93CE8AD424F1F314EAC94808087835",
       "Size": 131120,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__EtcItemgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/086-system-eu-EtcItemgrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/ItemStatData_ClassicAden.dat",
-      "Sha256": "D0FB4C608D4BFF45A35F0D62B2B86A26916646750BEBF6ACA0BF360CFB1EC524",
+      "Sha256": "B767AAA6B4920BA8CC325D8202A25C0BDC22675F089EA0EA5BECFB5A0E4B7FC1",
       "Size": 72240,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__ItemStatData_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/091-system-eu-ItemStatData_ClassicAden.dat"
     },
     {
       "Path": "system/eu/MSConditionData_ClassicAden.dat",
@@ -2260,9 +2260,9 @@
     },
     {
       "Path": "system/eu/Npcgrp_ClassicAden.dat",
-      "Sha256": "E4A3AE9B841FE9DC76C27A93B037277D8025781CCD684CDE69026B882583694C",
+      "Sha256": "DF47B17349A186B2261AFC63EE1084EB22932E794653495CE215958627980AA4",
       "Size": 250416,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.122/system__eu__Npcgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/096-system-eu-Npcgrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/SkillAcquire_ClassicAden.dat",
@@ -2272,33 +2272,33 @@
     },
     {
       "Path": "system/eu/SkillName_ClassicAden-eu.dat",
-      "Sha256": "5C4DF5CE3425C15BF770A990E62DD53C3B960805782AA99BA6FCEEAEF77590A5",
-      "Size": 1015856,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__eu__SkillName_ClassicAden-eu.dat"
+      "Sha256": "84B74B05EB3C2CAB5B23FD164EA3E5B8BCE7CE5E67680E1E003980BFE74C8CDD",
+      "Size": 1015984,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/099-system-eu-SkillName_ClassicAden-eu.dat"
     },
     {
       "Path": "system/eu/Skillgrp_ClassicAden.dat",
-      "Sha256": "5C92812D38561078C1471A1D68A320F84B9576CFDCC1950204575712165D04C2",
+      "Sha256": "891ED4A07F7B0A65F03C5364A30DDB5411F85E7F83B81CB1E67ED0838853B10C",
       "Size": 513584,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__eu__Skillgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/101-system-eu-Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/eu/character_style_ClassicAden-eu.dat",
-      "Sha256": "6A6C66CE64FBF78EDDC95B289B19E0C1C6805B40F53694C2E3D079E6949D02BB",
+      "Sha256": "3517A1B56093BA88224412D2AFFA955A675C1B877D039E05301EC34CAB7B6A31",
       "Size": 5424,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__eu__character_style_ClassicAden-eu.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/102-system-eu-character_style_ClassicAden-eu.dat"
     },
     {
       "Path": "system/eu/item_baseinfo_ClassicAden.dat",
-      "Sha256": "E7A63A38EB039EBD68C7CB7EC41B7A3F51868E6C7C6BCA284D36C87878594D69",
+      "Sha256": "ACE04C45FD3832811A19CFAAEDE580823D3F0261DF135D6F8E91137358C072CA",
       "Size": 72624,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__eu__item_baseinfo_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/104-system-eu-item_baseinfo_ClassicAden.dat"
     },
     {
       "Path": "system/pl/AdditionalItemGrp_ClassicAden.dat",
-      "Sha256": "F66E296397696D81C8A000780AB3B2032230A29D09BEF1F5C0F160B10A3113EF",
+      "Sha256": "2609F4A7AB696B27373B508A5F9158BBDCA26DB7C96A824E29496FE7B5DA4D24",
       "Size": 46640,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__AdditionalItemGrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/107-system-pl-AdditionalItemGrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/ArmorGrp_Res.dat",
@@ -2308,21 +2308,21 @@
     },
     {
       "Path": "system/pl/Armorgrp_ClassicAden.dat",
-      "Sha256": "A072F0FE41D4FF0F38F6569DBDAAC5248CB8C2D2C01FC1D83000F51418A7094C",
+      "Sha256": "0C2A44B921546D05B9BA2DF407D3CBBE1CBBF945DFF83E3CE16779E9A87ADFA0",
       "Size": 38448,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__pl__Armorgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/110-system-pl-Armorgrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/EtcItemgrp_ClassicAden.dat",
-      "Sha256": "08E7CAAF8FFC91A9A0F6C581762E575CFBFA14442330B319D12BE5FB303AE3D4",
+      "Sha256": "4608F4FE928DB1674CBDC29BAF4AB59A0E4CA73F28E3132925CF7550BB9CD93D",
       "Size": 130864,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__EtcItemgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/112-system-pl-EtcItemgrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/ItemStatData_ClassicAden.dat",
-      "Sha256": "0DD24254F68A2E1BD709AD4636420689625A4C8D5D38EC37AB6849C8DB57A00D",
+      "Sha256": "29104E987379ACF83A05F4BEFCBC9E68C232CD3E34DED014DB7905708EF970E0",
       "Size": 72112,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__ItemStatData_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/117-system-pl-ItemStatData_ClassicAden.dat"
     },
     {
       "Path": "system/pl/MSConditionData_ClassicAden.dat",
@@ -2338,9 +2338,9 @@
     },
     {
       "Path": "system/pl/Npcgrp_ClassicAden.dat",
-      "Sha256": "9EFB0C4C27FD1C42E5EC87328DF48BB3B1138696FB3FEA01A308582D7DFEE00F",
+      "Sha256": "814B77AC677EB85B0553A99DEB2843D463BDBF060E3FBC995CB02EB0E54DB81D",
       "Size": 250288,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.122/system__pl__Npcgrp_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/122-system-pl-Npcgrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/SkillAcquire_ClassicAden.dat",
@@ -2350,27 +2350,27 @@
     },
     {
       "Path": "system/pl/SkillName_ClassicAden-pl.dat",
-      "Sha256": "21F558BE063967C8E6E91C5F17C63CA3A48FEA56ABFF29436F2FEE7C212A6546",
-      "Size": 1157552,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__pl__SkillName_ClassicAden-pl.dat"
+      "Sha256": "3DADD85316908249D6CC31345264DCA32FD64DC32ED9700C63A46C098619C4AB",
+      "Size": 1157808,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/125-system-pl-SkillName_ClassicAden-pl.dat"
     },
     {
       "Path": "system/pl/Skillgrp_ClassicAden.dat",
-      "Sha256": "1484ECDA9D6C2B7919DBFDECBAB66FBB1C102CF04898A049A1CCBD7196FF07F3",
-      "Size": 513456,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.123/system__pl__Skillgrp_ClassicAden.dat"
+      "Sha256": "40316F7ABAD36C7FB087BBB134AB650E0E964A4AD67E770614D6EE3E21970392",
+      "Size": 513584,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/127-system-pl-Skillgrp_ClassicAden.dat"
     },
     {
       "Path": "system/pl/character_style_ClassicAden-pl.dat",
-      "Sha256": "6E9D46C57F55FA574A15607208D9C926D485944E9F1EEA3158EB5864865267F9",
+      "Sha256": "7AB627858F98E4CA2022DEA39D8DDD8D68C39A8A33AA1359DA058737F6224CAF",
       "Size": 5936,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.128/system__pl__character_style_ClassicAden-pl.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/128-system-pl-character_style_ClassicAden-pl.dat"
     },
     {
       "Path": "system/pl/item_baseinfo_ClassicAden.dat",
-      "Sha256": "8B4AFC79F077569DE8C548B611618E580917EAF851DC4E1D7508729B5FE38E6C",
+      "Sha256": "D33C8C80873B8638053B841E263BE0096309EA9E4333B568D62C2EA8E7244D5B",
       "Size": 72496,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/system__pl__item_baseinfo_ClassicAden.dat"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/130-system-pl-item_baseinfo_ClassicAden.dat"
     },
     {
       "Path": "SysTextures/CelestialMagicSkillIcons.utx",
@@ -2728,9 +2728,9 @@
     },
     {
       "Path": "system/es/NewQuestData_ClassicAden-es.dat",
-      "Sha256": "5B2680E1F433F3000EDD11159C87B898646E821B8A0BE1F26BEEBC21DB76B1FC",
-      "Size": 12080,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__es__NewQuestData_ClassicAden-es.dat"
+      "Sha256": "40C3AF26A1D93BC982789472803060FA024122A391D2C2FAB3F77F1ADBD6D5F3",
+      "Size": 12592,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/067-system-es-NewQuestData_ClassicAden-es.dat"
     },
     {
       "Path": "system/pl/ClassInfo_ClassicAden-pl.dat",
@@ -2752,9 +2752,9 @@
     },
     {
       "Path": "system/pl/NewQuestData_ClassicAden-pl.dat",
-      "Sha256": "4AD139E9EA117A8ACC7EC6B9CA7C90FF8CABFB4ACBED50F88B603D4BA81E82A2",
-      "Size": 13104,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.126/system__pl__NewQuestData_ClassicAden-pl.dat"
+      "Sha256": "FF55996B562ABB297F0B0849B061CA68AA1F63F8C560028F20BC36088C6C2BB6",
+      "Size": 13616,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/119-system-pl-NewQuestData_ClassicAden-pl.dat"
     },
     {
       "Path": "SysTextures/CelestialDwarfMystic.utx",
@@ -2830,9 +2830,9 @@
     },
     {
       "Path": "SysTextures/CelEmeraldTx14.utx",
-      "Sha256": "E9B7F249BF3083A5BA4A13E0A280E141A07C4B86324ED29D3A1D2F606B5C7A57",
-      "Size": 164316624,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.124/SysTextures__CelEmeraldTx14.utx"
+      "Sha256": "653ACA4D35DC50F9415BEE463EC1BBBEAFB8D5E06C97B2D9FD4D13E6B97690A6",
+      "Size": 164326530,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/000-SysTextures-CelEmeraldTx14.utx"
     },
     {
       "Path": "SysTextures/CelestialOfflineActiveVisuals.utx",
@@ -2887,10 +2887,430 @@
       "Sha256": "460305944C349E2DD7BFE2E195ADC124BBC97C6931A991D63A39F319BB5D3C95",
       "Size": 1049398,
       "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.127/SysTextures__CelestialCodexPanel.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCBanner01.utx",
+      "Sha256": "7A86A158BA32418C28AD40027FB49E3EEBBB13982DFD2BB1E2E5842A614D1E00",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/001-SysTextures-CelestialCCBanner01.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCDeaths01.utx",
+      "Sha256": "28C1C3F19E4BFBA90D03251EAC2609F2C822567229E0AC0F06680C6F99F6A448",
+      "Size": 1842,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/002-SysTextures-CelestialCCDeaths01.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCFrameR01.utx",
+      "Sha256": "9632025CAB371650EACF822EB5ACBAABD859C2835100F428CFB19EDC05CD7320",
+      "Size": 9012,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/003-SysTextures-CelestialCCFrameR01.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCHeader01.utx",
+      "Sha256": "4931E7B5AFFE5FA50B5CB975696CB9AB20271406E7011B06F5123B25C09D2E9D",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/004-SysTextures-CelestialCCHeader01.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCInactive.utx",
+      "Sha256": "FEDFBD19289272464B0AE588FBDBDB7D822CE52D34C14F150DFE976E12C110AD",
+      "Size": 1842,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/005-SysTextures-CelestialCCInactive.utx"
+    },
+    {
+      "Path": "SysTextures/CelestialCCSwords01.utx",
+      "Sha256": "454B9AFAC32BC78016C2E42866A60F3A738622B2913F93C2B83D8A35EA637B31",
+      "Size": 1842,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/006-SysTextures-CelestialCCSwords01.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtBase.utx",
+      "Sha256": "ED1975F6FA0D229E04C8F9CEA08AB2CCA688FE6D0C021B71C1B6A3DFB73CD88A",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/007-SysTextures-ImmExtBase.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtBooks.utx",
+      "Sha256": "2F279CDCC27C6900C006C4104E8659C648726A682E260A5A5BD097437BA1B577",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/008-SysTextures-ImmExtBooks.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtDolls.utx",
+      "Sha256": "21F61912422148E947DB31DB483E2C9A22651843331B693C964CA4AABB1A38DC",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/009-SysTextures-ImmExtDolls.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtNext.utx",
+      "Sha256": "6D88B6E2B943513B51814654C5E715793DF79A5BDBFCFABA251BC9F1B7AAF63F",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/010-SysTextures-ImmExtNext.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtPattern.utx",
+      "Sha256": "C9F35D0274327ABA43F0013D04584D96E8B441FD82429829D365ABFFB767DA9A",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/011-SysTextures-ImmExtPattern.utx"
+    },
+    {
+      "Path": "SysTextures/ImmExtPrev.utx",
+      "Sha256": "B3BCC57EE6DB356FEE2F46FEA7904A45F4F393D483B7B0DAA4C4283D10EE68ED",
+      "Size": 17204,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/012-SysTextures-ImmExtPrev.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsCCKitUI001.utx",
+      "Sha256": "C85DAD0A680B03D88784B4EB5E46699CC0A508EBC7BEB7CA1B4A6CB48C02F946",
+      "Size": 3985217,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/013-SysTextures-ImmortalsCCKitUI001.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsCCSkills01.utx",
+      "Sha256": "993ECF0BDE735CC52FD5C41F279A492FE739BF85AF1F5FB603EAE310ED1B5590",
+      "Size": 67034,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/014-SysTextures-ImmortalsCCSkills01.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsCCSkills02.utx",
+      "Sha256": "95BACE5404E89458FAA52A59F980780E9B9ED40FF94554DC4B829641504BB6AF",
+      "Size": 476814,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/015-SysTextures-ImmortalsCCSkills02.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsCCSkills03.utx",
+      "Sha256": "5A9FE76BD754AE3ECA5AB4B56661BA190624E7C4490323F41C16BE783CDDC208",
+      "Size": 2312901,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/016-SysTextures-ImmortalsCCSkills03.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex01.utx",
+      "Sha256": "78F33018758F9E1CA87CC50F6F8C1189E6260E78E7C30D7195344EF5909D04F5",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/017-SysTextures-ImmortalsPanelTex01.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex02.utx",
+      "Sha256": "86508339D2882090116116C498FC2B01636CD105F6DBB5F6EA797F57DA43E177",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/018-SysTextures-ImmortalsPanelTex02.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex03.utx",
+      "Sha256": "3060EEE7CDAFBB88AF80A424E95867D1DCA867916055EF8D3E6ADD947EF2A77C",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/019-SysTextures-ImmortalsPanelTex03.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex04.utx",
+      "Sha256": "6EF5BA24CFE9BB8BD1CA834BEE491349BA4127FD485677ABBFE7DC7EB4887566",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/020-SysTextures-ImmortalsPanelTex04.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex05.utx",
+      "Sha256": "349CDFDD136121338CB52DCA08B48C7C674695C14276C3DD2639DE936F2CEEC7",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/021-SysTextures-ImmortalsPanelTex05.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex06.utx",
+      "Sha256": "6F1CFADEF88EA11AF60496776C2221D88A083AC0950FFD7D690874CA970D6BE2",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/022-SysTextures-ImmortalsPanelTex06.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex07.utx",
+      "Sha256": "A4D91467D553210980ECF4664321B6A46C60BD7B4ED71890A80CB7CAA6D8ED18",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/023-SysTextures-ImmortalsPanelTex07.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex08.utx",
+      "Sha256": "5DF13F61781CBA2E1655B7CA8A4A95216ED8C65944A21FAC167F3E440DD1A28A",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/024-SysTextures-ImmortalsPanelTex08.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex09.utx",
+      "Sha256": "F99CD4D756C6C5B26223B08AD5E6C9486CC7FA39DE0CC3B906D89DD14EA7FFDC",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/025-SysTextures-ImmortalsPanelTex09.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex10.utx",
+      "Sha256": "7711A93B94D3019E97B1C7AEE05514CB5C02B46C26BB9101546E4B4C318C5628",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/026-SysTextures-ImmortalsPanelTex10.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex11.utx",
+      "Sha256": "DEFA9982C394A4AFA48FEAB97F68B19101BBC979932243EF58EA601C333DD991",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/027-SysTextures-ImmortalsPanelTex11.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex12.utx",
+      "Sha256": "1F86894DFE3F166712A44032D7DCD99332073E4D6561D731EAD159ED26DDAAAC",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/028-SysTextures-ImmortalsPanelTex12.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex13.utx",
+      "Sha256": "FB66CCA169F8E6030F68B128077AF892374FE9994A910C70F6278BA1762FC6E6",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/029-SysTextures-ImmortalsPanelTex13.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex14.utx",
+      "Sha256": "53804DE55741E0FE3DD3AB53426EF3AD31208CD7AABC8E8A0A53026BCB73C708",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/030-SysTextures-ImmortalsPanelTex14.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex15.utx",
+      "Sha256": "4FA30B328A46E520134EE34A77C5DE84A4D9312142851DC01F9721759AFC8012",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/031-SysTextures-ImmortalsPanelTex15.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex16.utx",
+      "Sha256": "627D768BFAAE8162CEB659208F79C47D6ACED630FA06DC8016CC64685758593C",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/032-SysTextures-ImmortalsPanelTex16.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex17.utx",
+      "Sha256": "F384C43027E93CC287A4098B24B4F39288030AC98085CF61174CC9CA8E323925",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/033-SysTextures-ImmortalsPanelTex17.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex18.utx",
+      "Sha256": "F8478C94BF36DDCAB262FCC3931DFD470152F6E7A2F763D707EA37E04C63A1B7",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/034-SysTextures-ImmortalsPanelTex18.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex19.utx",
+      "Sha256": "82E367CB3FC3352633242C74ADAF05687FBEBDA5C62762F9DBBC4842E9799955",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/035-SysTextures-ImmortalsPanelTex19.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex20.utx",
+      "Sha256": "EC7C75818B7EB1B19B7235D72FC9867A55FA701DE8BE7C1C32D80126095CDA75",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/036-SysTextures-ImmortalsPanelTex20.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex21.utx",
+      "Sha256": "2229746151FD5912F078403232FD7D8FE917D3E74E16650D9DC63FDD82A1636F",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/037-SysTextures-ImmortalsPanelTex21.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex22.utx",
+      "Sha256": "E274E14F9E0ED540F0D0925B23DFC796E9DC2A1A540E27087F276730FC0F7DE1",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/038-SysTextures-ImmortalsPanelTex22.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex23.utx",
+      "Sha256": "E9647D61A4E8CD3FBB7C043C4C778A2E61B5A8CD06FD877752A6C2DAAA5FCA52",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/039-SysTextures-ImmortalsPanelTex23.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex24.utx",
+      "Sha256": "5754E1F5074187025E3F0F232710334095967183426FBB3E44BE85A8C8E98F9B",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/040-SysTextures-ImmortalsPanelTex24.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex25.utx",
+      "Sha256": "ACC38AC1806A128B17CC63C940B09FA673A5C3E28816968D624D379895623B3B",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/041-SysTextures-ImmortalsPanelTex25.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex26.utx",
+      "Sha256": "50FB6AAB3C968E43046F3DBF9DC10B746A33E5D1FCAE76BAEB946BC8E09A729E",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/042-SysTextures-ImmortalsPanelTex26.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex27.utx",
+      "Sha256": "651E67DCAD565E849C914863059CF9923E3AD617F92C76FAD0AC80937ACC1EC1",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/043-SysTextures-ImmortalsPanelTex27.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex28.utx",
+      "Sha256": "F53EA3722220B8F8D500DE7F1C9087983A2D4BD3AE30EB6607B0FB4AF8B00958",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/044-SysTextures-ImmortalsPanelTex28.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex29.utx",
+      "Sha256": "15EE818D3E7923854DFF5FA66BF7B538223308F5EDF108D5DF0DEB220CD7B376",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/045-SysTextures-ImmortalsPanelTex29.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex30.utx",
+      "Sha256": "D6EC895860C1CE3178286D06F1CB90EF7DBAC3568A8A10D03941C874DF80949B",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/046-SysTextures-ImmortalsPanelTex30.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex31.utx",
+      "Sha256": "681E2ED7E6682BFB553F09AD9803619714E2E9CFC242D22CE8990154A6547CDC",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/047-SysTextures-ImmortalsPanelTex31.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex32.utx",
+      "Sha256": "938394FA2892D365369CA12C0FEEA38A385E36A5FD8614F13614E3F47DDF6028",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/048-SysTextures-ImmortalsPanelTex32.utx"
+    },
+    {
+      "Path": "SysTextures/ImmortalsPanelTex33.utx",
+      "Sha256": "005E99B935E3F4453EB43E6F424BFB1CAAD346A97850D4E2AE5D6B34C5AD0263",
+      "Size": 1049398,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/049-SysTextures-ImmortalsPanelTex33.utx"
+    },
+    {
+      "Path": "system/es/AdditionalNpcGrpParts_Classic.dat",
+      "Sha256": "47B76D27422B493F9A44FF6B5C17B41ED889A55712D59CA260FEA799FCAC175B",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/056-system-es-AdditionalNpcGrpParts_Classic.dat"
+    },
+    {
+      "Path": "system/es/AdditionalNpcGrpParts_ClassicAden.dat",
+      "Sha256": "DB45BD140C400239EBF2B9BE7A8F7A444E442E4AA8D6F8BD63FE2E15ACAECBBA",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/057-system-es-AdditionalNpcGrpParts_ClassicAden.dat"
+    },
+    {
+      "Path": "system/es/HuntingZone_ClassicAden-es.dat",
+      "Sha256": "8391E8E89F551CB7AE5ED5A3DE9C5CC0C720930A0668BA86D21F029723B633CD",
+      "Size": 21936,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/061-system-es-HuntingZone_ClassicAden-es.dat"
+    },
+    {
+      "Path": "system/es/NewQuestDialog_ClassicAden-es.dat",
+      "Sha256": "D8398634B11F8CB25C1441B05BD0014BC18CAE2550C09860A69C146AFA0FAF4E",
+      "Size": 40752,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/068-system-es-NewQuestDialog_ClassicAden-es.dat"
+    },
+    {
+      "Path": "system/es/SkillName_Classic-es.dat",
+      "Sha256": "0354489FD86E8110BA5D1454382B590FD00ABB7FC65C5722236FC28CB0B4B9C6",
+      "Size": 696752,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/072-system-es-SkillName_Classic-es.dat"
+    },
+    {
+      "Path": "system/es/Skillgrp_Classic.dat",
+      "Sha256": "CA6338FC6B55112AD2291362141F71009032EE4CD65E1E0AF8F41EE47D4314A2",
+      "Size": 310064,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/074-system-es-Skillgrp_Classic.dat"
+    },
+    {
+      "Path": "system/es/teleportlist_ClassicAden.dat",
+      "Sha256": "E57BA68D3418F379901569EEC3FA65B59856B1391EFA2C9C08131CB530529F17",
+      "Size": 1200,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/079-system-es-teleportlist_ClassicAden.dat"
+    },
+    {
+      "Path": "system/eu/AdditionalNpcGrpParts_Classic.dat",
+      "Sha256": "47B76D27422B493F9A44FF6B5C17B41ED889A55712D59CA260FEA799FCAC175B",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/082-system-eu-AdditionalNpcGrpParts_Classic.dat"
+    },
+    {
+      "Path": "system/eu/AdditionalNpcGrpParts_ClassicAden.dat",
+      "Sha256": "DB45BD140C400239EBF2B9BE7A8F7A444E442E4AA8D6F8BD63FE2E15ACAECBBA",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/083-system-eu-AdditionalNpcGrpParts_ClassicAden.dat"
+    },
+    {
+      "Path": "system/eu/HuntingZone_ClassicAden-eu.dat",
+      "Sha256": "11CD0598C400BE2BAF603E5520E539FD27C30215DFC4C341FD219B39E5BD1B5E",
+      "Size": 21168,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/087-system-eu-HuntingZone_ClassicAden-eu.dat"
+    },
+    {
+      "Path": "system/eu/NewQuestDialog_ClassicAden-eu.dat",
+      "Sha256": "7F5430FF3ED776BF3039612A486514759C0C97ACDA585F73583DC268311802E2",
+      "Size": 36400,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/094-system-eu-NewQuestDialog_ClassicAden-eu.dat"
+    },
+    {
+      "Path": "system/eu/SkillName_Classic-eu.dat",
+      "Sha256": "0354489FD86E8110BA5D1454382B590FD00ABB7FC65C5722236FC28CB0B4B9C6",
+      "Size": 696752,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/098-system-eu-SkillName_Classic-eu.dat"
+    },
+    {
+      "Path": "system/eu/Skillgrp_Classic.dat",
+      "Sha256": "417AF639F52FDCFECAFBC922D566106E3F614448D852531495D3220B4244708A",
+      "Size": 310064,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/100-system-eu-Skillgrp_Classic.dat"
+    },
+    {
+      "Path": "system/eu/teleportlist_ClassicAden.dat",
+      "Sha256": "E57BA68D3418F379901569EEC3FA65B59856B1391EFA2C9C08131CB530529F17",
+      "Size": 1200,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/105-system-eu-teleportlist_ClassicAden.dat"
+    },
+    {
+      "Path": "system/pl/AdditionalNpcGrpParts_Classic.dat",
+      "Sha256": "47B76D27422B493F9A44FF6B5C17B41ED889A55712D59CA260FEA799FCAC175B",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/108-system-pl-AdditionalNpcGrpParts_Classic.dat"
+    },
+    {
+      "Path": "system/pl/AdditionalNpcGrpParts_ClassicAden.dat",
+      "Sha256": "DB45BD140C400239EBF2B9BE7A8F7A444E442E4AA8D6F8BD63FE2E15ACAECBBA",
+      "Size": 688,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/109-system-pl-AdditionalNpcGrpParts_ClassicAden.dat"
+    },
+    {
+      "Path": "system/pl/HuntingZone_ClassicAden-pl.dat",
+      "Sha256": "215DB535FDDEBB8A1CB022C7D69A1CC695924F05CCF8249D86ECF7C1B047C9C8",
+      "Size": 26672,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/113-system-pl-HuntingZone_ClassicAden-pl.dat"
+    },
+    {
+      "Path": "system/pl/NewQuestDialog_ClassicAden-pl.dat",
+      "Sha256": "5AE396B49AC7B39EBBE1BEAB4DBA8B65056ABE32B5EE46B6043756A23ABE55A4",
+      "Size": 53296,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/120-system-pl-NewQuestDialog_ClassicAden-pl.dat"
+    },
+    {
+      "Path": "system/pl/SkillName_Classic-pl.dat",
+      "Sha256": "0354489FD86E8110BA5D1454382B590FD00ABB7FC65C5722236FC28CB0B4B9C6",
+      "Size": 696752,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/124-system-pl-SkillName_Classic-pl.dat"
+    },
+    {
+      "Path": "system/pl/Skillgrp_Classic.dat",
+      "Sha256": "9818FA21A16D33E88EA06F6C7049D90A6DB8A1FC576123D6AC6338EC7DED5F40",
+      "Size": 310064,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/126-system-pl-Skillgrp_Classic.dat"
+    },
+    {
+      "Path": "system/pl/teleportlist_ClassicAden.dat",
+      "Sha256": "E57BA68D3418F379901569EEC3FA65B59856B1391EFA2C9C08131CB530529F17",
+      "Size": 1200,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.130/131-system-pl-teleportlist_ClassicAden.dat"
     }
   ],
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "BFHzjfHUoevcjftFpp4404Enf1MV15K57zXcZK9V/dyeZa9CZtxzp2AcDQjUNAhBcXnhqdqSr8AFkhkB4L5MAVM8OZWb\u002Bl9KATZwy/TabAuEuN5yeBsvoPQ4lMpeVnaZN/7flV9N\u002BtUBALUdhx1UdkNiwDVNf9JovpmEwwp890a2XfM53AqhORO5OJjteIo4oTMX57cJyzLmcUMyiBed5ZM\u002BxZuyigQEkObKauMYRHUn9znezlaG61A2eblAYIKNE9lEO1NErjXwavAALXKcm6Bz3/rpbUfo7xWuc\u002B7cNvaCk8JaOtnC/lVMy6KeVBtKJAmz9N84BycXKqZHY76noI1xFBF8fQpwJ1fs5Pd2hBoUWN4EdHwwaVkBtaEtKtY0IPyLSfMGTn5kEADF4lG8rWhYT1IylUQ/aCRec2sjFloFD2TY/iXrs051nuMg9AuGljqpinw\u002BfaO51V0p5TMZEogrMIxJ3PeGAP1wso0xNtk3N8LiX5N4DbZ2wJl6NB/u"
+  "Signature": "KLbGdWJtmyLFEHIAqIVYaBu22hfVox2nOhz3NkmjePhgyHE31nKtBcTFP05ozpvCyJqXKn0qGjQTeuu1VjMTO6xYPYGba49b6y/Ca78xLvc3iiROor7QJJWJM\u002B1i73jaxB4q6uzGRcbpC9dKkyI4GgNLiiDz8\u002Bq9RbMYrIhpcsFri\u002BcB4FsiDe5Hx3SxMBhvdd\u002BfclCTT9qMtdh4JxsIrOJlxL3EwtqYGkhtqLR4nPZjOlakFf0dWXYCPJotvE752F9O05cIy\u002BA0wa8hoHkCIHcLkVMEq42mKuMIyKNOa9Bf00B0EjP8Idk/2cARs3gc\u002B19cY6nR/3UfMoWc\u002BxqwpNpKxSx74\u002BVwBaN2DiyY9pOwOzZQCcIcNhoauURZe\u002BFSSIbl6pRuMncZ8GRbyer9tq6a8t/RiZXxe4lMxJ5ri5SskFNKrupVOvC9rWSLox0nCK5XwI6ekm36IXsPXMMnNqUrEvCkNzNlFjOWwlHbQF39DPnArqSWx567y11FSLAv"
 }

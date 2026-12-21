@@ -1,5 +1,45 @@
 [
   {
+    "id": "celestial-1.0.130-1",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.130 · Missões e recompensas",
+    "description": "A jornada dos níveis 64 a 76 ganhou seis missões. No total, a sequência completa de missões de 64 a 76, incluindo a caixa final, entrega 50 Magic Tablets, 1 milhão de Adena e 13 mil Spirit Ore, além de outros itens. Em Forsaken Plains, há 40 novos pontos de aparecimento de monstros e mais opções para avançar nas duas primeiras missões.",
+    "date": "2026-12-21",
+    "order": -47
+  },
+  {
+    "id": "celestial-1.0.130-2",
+    "category": "atualizacoes",
+    "title": "Novo Alt+B e proteção por PIN",
+    "description": "O Community Board reúne Player Inspect, Promo Code, Referral Manager e Performance Settings. Consulte os equipamentos de outro personagem pelo nome e ajuste o tamanho dos elementos da interface. Em Account Security PIN, escolha quais ações proteger, como trocas, vendas, exclusão de itens e encantamento.",
+    "date": "2026-12-21",
+    "order": -46
+  },
+  {
+    "id": "celestial-1.0.130-3",
+    "category": "atualizacoes",
+    "title": "Party de seis e bônus de EXP",
+    "description": "Qualquer membro pode convidar jogadores até completar seis, incluindo o líder. Com 3 ou 4 personagens elegíveis no alcance do farm, a party ganha +30% de EXP. Com 5 ou 6, ganha +100%. Vale para monstros comuns. Confira o bônus na barra de buffs. O líder continua responsável pelo Command Channel.",
+    "date": "2026-12-21",
+    "order": -45
+  },
+  {
+    "id": "celestial-1.0.130-4",
+    "category": "atualizacoes",
+    "title": "Extração de Books, Pattern e Dolls",
+    "description": "Abra o Alt+B e escolha o que extrair por 1 Adena. Confira o resultado antes de confirmar. Para transferir o progresso de um Pattern, use a opção de aplicação na tela de extração. A Doll sai da conta e volta ao inventário em um cupom de nível base. Melhorias da Doll são perdidas.",
+    "date": "2026-12-21",
+    "order": -44
+  },
+  {
+    "id": "celestial-1.0.130-5",
+    "category": "atualizacoes",
+    "title": "Monster Balance e Magic Tablets",
+    "description": "Ajustamos a vida e as defesas dos monstros de campo em áreas selecionadas. Os Solo Bosses Elite podem entregar a Magic Tablet de Solo Boss, negociável no World Trade. Use o item com dois cliques para convertê-lo em uma Magic Tablet comum.",
+    "date": "2026-12-21",
+    "order": -43
+  },
+  {
     "id": "celestial-1.0.126",
     "category": "atualizacoes",
     "title": "Celestial 1.0.126 · Your Next Quest",
