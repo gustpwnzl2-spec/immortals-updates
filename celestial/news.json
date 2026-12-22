@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.131",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.131 · Teleporte de missões",
+    "description": "Ajustamos os destinos de quatro missões da jornada em Forsaken Plains e Silent Valley. Feche o jogo e atualize pelo launcher antes de entrar. O progresso, as metas e as recompensas foram preservados.",
+    "date": "2026-12-21",
+    "order": -48
+  },
+  {
     "id": "celestial-1.0.130-1",
     "category": "atualizacoes",
     "title": "Celestial 1.0.130 · Missões e recompensas",
