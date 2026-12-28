@@ -1,5 +1,205 @@
 [
   {
+    "id": "celestial-1.0.132-1",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.132 · Prévia da atualização",
+    "description": "Feche todas as janelas do jogo e atualize pelo launcher antes de entrar. Esta versão traz três subclasses, ajustes de combate, novas opções de missões, mudanças nas zonas especiais e melhorias na interface. Abra os tópicos abaixo para conferir cada mudança. As habilidades Heroic continuam disponíveis.",
+    "date": "2026-12-28",
+    "order": -73
+  },
+  {
+    "id": "celestial-1.0.132-2",
+    "category": "atualizacoes",
+    "title": "Subclasses · Três vagas com Eins",
+    "description": "Procure Eins em Giran para cadastrar subclasses nos níveis 76, 80 e 85. Cada escolha ocupa uma vaga permanente. Em Character Status, use os brasões para alternar entre as classes e voltar à principal. A classe principal aparece em vermelho, as subclasses em verde e as vagas vazias com cadeado. Passe o mouse sobre os brasões para identificar cada classe.",
+    "date": "2026-12-28",
+    "order": -72
+  },
+  {
+    "id": "celestial-1.0.132-3",
+    "category": "atualizacoes",
+    "title": "Maestro · Ícone e aprendizado",
+    "description": "Unleashed Iron Power recebeu o ícone de Mechanic Masterpiece. Para aprender a habilidade, o Maestro precisa do nível 76, 7.900 SP e um Rare Spellbook. Heavy Smash, Flying Hammer, Iron Hammer Shot, Tempered Steel e Impalement começam no nível 76 e custam 7.200 SP cada, sem livro no primeiro nível.",
+    "date": "2026-12-28",
+    "order": -71
+  },
+  {
+    "id": "celestial-1.0.132-4",
+    "category": "atualizacoes",
+    "title": "Maestro · Progressão das habilidades",
+    "description": "Heavy Smash, Flying Hammer e Iron Hammer Shot têm dez níveis, liberados nos níveis 76, 80, 84, 88, 90, 91, 92, 93, 94 e 95 do personagem. Tempered Steel evolui nos níveis 76, 82, 87 e 90. Impalement evolui nos níveis 76, 82 e 85.",
+    "date": "2026-12-28",
+    "order": -70
+  },
+  {
+    "id": "celestial-1.0.132-5",
+    "category": "atualizacoes",
+    "title": "Combate · Orcs, Sylphs e Kamael",
+    "description": "Os buffs comuns de Chants, Elemental e Soul selecionados passaram a funcionar como passivas. Revisamos os bônus de velocidade, velocidade de ataque, defesa mágica, velocidade de conjuração e magia crítica. Ajustamos a progressão de Elemental Magic Barrier e Elemental Wild Magic. Berserker e os buffs pessoais foram preservados.",
+    "date": "2026-12-28",
+    "order": -69
+  },
+  {
+    "id": "celestial-1.0.132-6",
+    "category": "atualizacoes",
+    "title": "Combate · Life Gain, Relict e Heart of Sword",
+    "description": "Revisamos os efeitos ativados por Life Gain, a duração e os bônus em cada faixa, inclusive nas versões encantadas. Relict concede regeneração fixa de MP de +3, +4, +5 ou +6 conforme o nível, mantendo a condição de arma mágica. Heart of Sword passa a conceder ataque físico fixo de +200, +250 ou +1.000 nos níveis 1, 2 e 3.",
+    "date": "2026-12-28",
+    "order": -68
+  },
+  {
+    "id": "celestial-1.0.132-7",
+    "category": "atualizacoes",
+    "title": "Combate · Ativações e encantamentos",
+    "description": "Corrigimos as faixas de DEX de Rogue Agility em 65, 75 e 85. Nemesis aplica uma única redução de cura e inclui o efeito de defesa mágica da versão encantada no efeito principal de 10 segundos. Revisamos o golpe final de Wild Beat e Crazy Waltz em +3 e a ativação de Eva’s Help no nível 2.",
+    "date": "2026-12-28",
+    "order": -67
+  },
+  {
+    "id": "celestial-1.0.132-8",
+    "category": "atualizacoes",
+    "title": "Magos · Arcana Burst e Phantom Strike",
+    "description": "Warlock aprende Arcana Burst a partir do nível 40 por 100 SP, sem livro. Ajustamos a evolução até Arcana Lord e a identificação de habilidades ofensivas. Phantom Strike ganhou suporte a uso automático e melhorias de ícone. Revisamos também a nitidez e o arraste de ícones de habilidades, incluindo Arcana Mastery e Arcana Harmony.",
+    "date": "2026-12-28",
+    "order": -66
+  },
+  {
+    "id": "celestial-1.0.132-9",
+    "category": "atualizacoes",
+    "title": "Anã maga · Air Rush",
+    "description": "A anã maga e suas evoluções recebem Air Rush automaticamente. A habilidade avança contra um alvo a uma distância de 100 a 600 e causa dano mágico. São três níveis, sem exigência de arma. No nível 3, consome 38 MP e tem poder 130. A recarga é de 7 segundos. Earth Grasp, Stone Gaze e Poisoned Dust também receberam ajustes na identificação de ataques.",
+    "date": "2026-12-28",
+    "order": -65
+  },
+  {
+    "id": "celestial-1.0.132-10",
+    "category": "atualizacoes",
+    "title": "Anões · Random Weapon Performance",
+    "description": "Os dois golpes foram mantidos. A habilidade agora tem 40% de chance de aplicar um dos três efeitos de controle no alvo principal por 3 segundos. Stun, Knockdown e Fear têm a mesma chance de sair quando o efeito é ativado.",
+    "date": "2026-12-28",
+    "order": -64
+  },
+  {
+    "id": "celestial-1.0.132-11",
+    "category": "atualizacoes",
+    "title": "Monstros e caça automática",
+    "description": "Mantivemos o balanceamento de HP, defesa física e defesa mágica dos monstros comuns em 76 áreas, com exceções por região. As regras de EXP e de drops dessas áreas continuam valendo. Ajustamos o retorno dos monstros ao ponto de origem durante a caça automática. Safe Farm foi retirado desta versão.",
+    "date": "2026-12-28",
+    "order": -63
+  },
+  {
+    "id": "celestial-1.0.132-12",
+    "category": "atualizacoes",
+    "title": "Solo Boss, Field Boss e Command Channel",
+    "description": "O loot dos 70 Solo Bosses Elite segue o fluxo normal de drops. Os Field Bosses mantêm a distribuição pelo DKP Warehouse. A janela de drops agora mostra quantidade e chance por entrada. Na aba Command Channel, acompanhe o dano por grupo. Em Skills > Stats, consulte os totais históricos de PvP e mortes por grupo e integrante.",
+    "date": "2026-12-28",
+    "order": -62
+  },
+  {
+    "id": "celestial-1.0.132-13",
+    "category": "atualizacoes",
+    "title": "Missões · Recompensas e EXP",
+    "description": "Corrigimos a prévia dos itens em Cemetery e Plains of Glory, incluindo as 50 HP Potions da segunda etapa em Plains of Glory. A tela de missões agora reflete os valores de EXP do servidor em Cemetery, Pay Respects to Fallen Brethren e Plains of Glory. Também revisamos nomes e descrições nos três idiomas.",
+    "date": "2026-12-28",
+    "order": -61
+  },
+  {
+    "id": "celestial-1.0.132-14",
+    "category": "atualizacoes",
+    "title": "Ascension e World Trade",
+    "description": "The Immortal’s Ascension agora entrega 10 Magic Tablets (Sealed) no lugar da caixa final. A meta de 3.000 abates e o nível 76 para receber a recompensa foram mantidos. Os tablets da jornada e os pacotes restritos não podem ser anunciados no World Trade. O pacote de Magic Tablet obtido nos Solo Bosses continua negociável. O saldo também aparece em My Items.",
+    "date": "2026-12-28",
+    "order": -60
+  },
+  {
+    "id": "celestial-1.0.132-15",
+    "category": "atualizacoes",
+    "title": "Mission Crystals · Loja e resgate",
+    "description": "Na aba Specials, o cristal diário custa 1 IC e o semanal custa 5 IC. Por 60 IC, o Immortals Pack Crystal Mission traz 30 cristais diários e 7 semanais. Para concluir uma missão elegível, use Buy Mission com um cristal do período correspondente. Depois clique em Receive para receber o prêmio.",
+    "date": "2026-12-28",
+    "order": -59
+  },
+  {
+    "id": "celestial-1.0.132-16",
+    "category": "atualizacoes",
+    "title": "Special Zones · Tempo e retorno",
+    "description": "A lista de zonas mostra quatro opções por página, com tempo restante, entrada e recarga. Transcendence dura 10 minutos e Training dura 60 minutos, contados desde a entrada. Se sair ou desconectar, você tem até 5 minutos para voltar, respeitando o fim da sessão original. Falar com o NPC não reinicia o relógio.",
+    "date": "2026-12-28",
+    "order": -58
+  },
+  {
+    "id": "celestial-1.0.132-17",
+    "category": "atualizacoes",
+    "title": "Extra Pass e Immortals Pack v1",
+    "description": "Os passes de Training e Transcendence liberam uma entrada extra quando a zona está em recarga e não há sessão ativa ou reservada. O limite é de um passe por personagem e por zona até o reset das 06h30. O Immortals Pack v1 passou de 22 para 24 recompensas, com um passe garantido de cada zona.",
+    "date": "2026-12-28",
+    "order": -57
+  },
+  {
+    "id": "celestial-1.0.132-18",
+    "category": "atualizacoes",
+    "title": "Transcendence · Habilidades em área",
+    "description": "Revisamos as versões em área de Heavy Strike, Iron Strike, Heavy Smash, Fortune Shot, Fortune Hit (Dream) e Edge Glint para Warsmith, Maestro, Bounty Hunter, Fortune Seeker e Bartz. Também corrigimos limites de nível de habilidades da zona, a exibição dos efeitos e a barra durante a instância.",
+    "date": "2026-12-28",
+    "order": -56
+  },
+  {
+    "id": "celestial-1.0.132-19",
+    "category": "atualizacoes",
+    "title": "Performance Settings · Debuffs e Limits",
+    "description": "Em Alt+B, Show Debuffs controla a linha de efeitos negativos acima do HP. Show Limits controla os indicadores pessoais de habilidades como Enlightenment. A lista contempla 105 habilidades, incluindo Nightmare Influence e Wild Growl - Speed. O painel recebeu chaves de ativação mais claras e foi reorganizado sem o bloco de horários.",
+    "date": "2026-12-28",
+    "order": -55
+  },
+  {
+    "id": "celestial-1.0.132-20",
+    "category": "atualizacoes",
+    "title": "Monstros · Nível e identificação",
+    "description": "Use Show UI Mob para mostrar ou ocultar o losango de nível. O jogo salva a escolha no computador. Ajustamos as cores, o alinhamento de nome e título, a seleção e a exibição após a morte. O nível acompanha o monstro até ele desaparecer. O tempo padrão do corpo dos monstros comuns passa a 6 segundos.",
+    "date": "2026-12-28",
+    "order": -54
+  },
+  {
+    "id": "celestial-1.0.132-21",
+    "category": "atualizacoes",
+    "title": "Chat General · Dez emotes",
+    "description": "Abra o seletor pelo botão de sorriso e passe o mouse sobre os emotes para ver os nomes. Os que você ainda não possui aparecem esmaecidos. Incluímos o emote Lixo na loja, ajustamos o efeito sobre o personagem e melhoramos a nitidez dos emotes na linha do chat, inclusive ao rolar o histórico.",
+    "date": "2026-12-28",
+    "order": -53
+  },
+  {
+    "id": "celestial-1.0.132-22",
+    "category": "atualizacoes",
+    "title": "Inventário, atalhos e encantamento",
+    "description": "A dica de Shift aparece nas informações dos itens. Use Shift para fixar, Shift + clique para abrir o menu e Ctrl para conferir o conteúdo de caixas compatíveis. Enchant, Mass Enchant e Compound ganharam categorias e coluna Max. Revisamos o painel de poções, a confirmação de Life Stone, as coleções, o visual do cadeado do PIN e o zoom pela roda do mouse.",
+    "date": "2026-12-28",
+    "order": -52
+  },
+  {
+    "id": "celestial-1.0.132-23",
+    "category": "atualizacoes",
+    "title": "Correio e aprendizado em lote",
+    "description": "Os novos atalhos permitem marcar mensagens como lidas, receber anexos elegíveis e aprender habilidades de classe disponíveis. O aprendizado em lote respeita os custos de SP e exclui habilidades que exigem itens ou substituição de outras habilidades. Anexos com cobrança continuam exigindo a operação individual.",
+    "date": "2026-12-28",
+    "order": -51
+  },
+  {
+    "id": "celestial-1.0.132-24",
+    "category": "atualizacoes",
+    "title": "Giran, Aden e Immortals Cake",
+    "description": "Giran recebeu quatro estátuas de destaque para os marcos 76, 80, 85 e 90, com aparência e coroas por nível. Hermit e Flaming Sword foram reposicionados perto da fonte. Melhoramos a circulação ao sul de Aden. Ao voltar para a área de um Immortals Cake, o efeito acompanha o tempo restante do bolo, sem acumular bônus.",
+    "date": "2026-12-28",
+    "order": -50
+  },
+  {
+    "id": "celestial-1.0.132-25",
+    "category": "atualizacoes",
+    "title": "Outros ajustes de interface",
+    "description": "Revisamos a apresentação de avisos de entrada, limites, dicas, molduras, catálogo de itens selados e nomes de itens da loja, incluindo o reset do Hunt Pass. Também ajustamos ícones, informações de habilidades e traduções nos catálogos em inglês, espanhol e polonês.",
+    "date": "2026-12-28",
+    "order": -49
+  },
+  {
     "id": "celestial-1.0.131",
     "category": "atualizacoes",
     "title": "Celestial 1.0.131 · Teleporte de missões",
