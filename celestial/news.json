@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.133",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.133 · Nível dos monstros",
+    "description": "Corrigimos o carregamento dos losangos de nível dos monstros. Feche todas as janelas do jogo e atualize pelo launcher. Em Performance Settings, ligue Show UI Mob para mostrar o nível e desligue para ocultá-lo. Sua preferência foi preservada.",
+    "date": "2026-12-28",
+    "order": -74
+  },
+  {
     "id": "celestial-1.0.132-1",
     "category": "atualizacoes",
     "title": "Celestial 1.0.132 · Prévia da atualização",

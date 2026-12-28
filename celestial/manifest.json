@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.132",
-  "ManifestId": "celestial-1.0.132",
+  "Version": "1.0.133",
+  "ManifestId": "celestial-1.0.133",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -1276,9 +1276,9 @@
     },
     {
       "Path": "system/L2.ini",
-      "Sha256": "45E40BFB87DF037D606FAE9F7942883412ECE8235E07A1242D9D46320BF2B069",
+      "Sha256": "44638FA7FF487E8157CC97487EFB0ACDFBD632D3AA8DDA75C5C2F956640C49BE",
       "Size": 4784,
-      "DownloadUrl": "https://raw.githubusercontent.com/gustpwnzl2-spec/immortals-updates/d59cda91feab18b7ab3d5d4cde41017d5c089a4b/celestial/assets/1.0.103/system/L2.ini"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.133/system__L2.ini"
     },
     {
       "Path": "SysTextures/CelestialHuntNativeAssets.utx",
@@ -3408,5 +3408,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "FH5TMV0wGRDn5rZMZaKHQy5EF4/Y04M5CMhynnn51sni\u002B872VqQ58pWwO5JdChuehbudduTmM1/TBHkoukVqGQQSeQ7COtcc880HSDenQKPxbLegA7O2b\u002B8gPVoCuq4wFh23UT2MEmXfW5hL/zXG5QHCKRaupTHkmRUXvyUV0csf9Y/JR9Abdo84vwsPyyXbRagHUAjJFOWx0ou4aQhYiGPxZz2wwIlXK8carLY3Fm21fXwYnYeLyqJYS1HPOkVQ2\u002B7NbGDkoDh889t1uzNvoWKCE8RvbA9ra/Q4gE32cOravz7F0oye4nB0OHYhkdKnBKTFzQ/jocW0yVt3mfCqx/pe/\u002BlwBhpp3NVh5PKFic1TMiWTDr9J0RL55qdDnEtxFRgTL8\u002BZ8q0ymB3Vb4kE2Ow2JQJ1kU1RexSuze4lw05Kpg8YDkUJNwY0WXk88UBbyUtFXutCv0b75AfkxjQkKpsIgqnCoZKcjzS\u002B8Y0\u002BnHCJ9YaiC93Hbm7dBcrFHX7s"
+  "Signature": "YUtVzKFdTZ22ZRpsqZe33wLcGJjHCFdxYFyBMuOpDMKxqv6m1lqQTwd2L\u002BEbHAguEWPhTJKX9a9VCtMzlmW\u002Bhccm6vUGlS61YJYDAoc459UrYNidMk4zvqjkuUFdSfRGqMLUstvZfWtLhvWGHv1tknCBlp12xOROgFU8/9RovB7zQCl6Lk\u002BHDme157mErBXWqPLN2jF2GnlVbPX5lTFIxuHLMepukzA3ouypnT5gBy34ZuW43rSkaTXNvVj4WPkGupkMrTpZ\u002BUYWbt5/Q2AuvHineqNnkjSgUjuk1T7/jlSoVZ9oiw5A2SXdR/uv6awxIl2Faihr8NAv\u002BdCQotQQGGuS4AeLLJSse\u002Bvt8jxJSVYG6v0TJMaMiZ4fIqECTiB48AsehylZpUuJEKNSEZDJpX908I1\u002B24ubnBo2/bMB7ueKs0QmOnUhSBD1qph9xAVcT74SH8UF/yYJbgaJQGdZIdIZL5RjjzEI9lRSjlLux6ncJy/Iu52xU7DcFHaDQpja"
 }
