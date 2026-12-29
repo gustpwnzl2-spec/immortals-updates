@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.136",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.136 · Uma tela por dispositivo",
+    "description": "Jogadores podem manter um personagem conectado por dispositivo. O cliente envia informações de hardware ao servidor para aplicar esse limite. Feche o jogo e atualize pelo launcher antes de entrar.",
+    "date": "2026-12-29",
+    "order": -77
+  },
+  {
     "id": "celestial-1.0.135",
     "category": "atualizacoes",
     "title": "Celestial 1.0.135 · Estabilidade ao desconectar",

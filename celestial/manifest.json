@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.135",
-  "ManifestId": "celestial-1.0.135",
+  "Version": "1.0.136",
+  "ManifestId": "celestial-1.0.136",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -1276,9 +1276,9 @@
     },
     {
       "Path": "system/L2.ini",
-      "Sha256": "44638FA7FF487E8157CC97487EFB0ACDFBD632D3AA8DDA75C5C2F956640C49BE",
+      "Sha256": "BD3077F8AE99A574B5F43AC790B552A4F392887B700103FB2033793A6C8357C2",
       "Size": 4784,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.133/system__L2.ini"
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.136/system__L2.ini"
     },
     {
       "Path": "SysTextures/CelestialHuntNativeAssets.utx",
@@ -3408,5 +3408,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "jhfHc5fIc7GFJ87fOGb5Fzdnv2vP/W\u002Bf52nm9tXj7lv8paIx4Q1D6UdV/Nz4ofBoV31NaM\u002BQUBRh67CHCy19Upc0st94rOVpAxd8fppUfD4xK3MQQG7R7vBVtomXbPqVVuLepfjLPJLGO2wlTJdx8tt2Fqzg6NJPnFhmKyQJCLSSIWWq7iKgIyEp\u002BNNwqXL4ExUIbG6saBqBzEpjKELdvBaivtepRAgwY13n9bUeBaXMwl0jyQlJLl5gqpGnUBpVyIp\u002BfL/gGsxu0FOEMNa69XbiFwv9Z9nJ\u002BTM/DAy69Fk/8mRYrW30QHNVexUX\u002Bi\u002BiiFGUHYr1OD\u002BKEotwDAkPG1HlakQxm6S0ILSxpFKh7pr5iY8QQEXVdxZ6bnbRXePxsOk1Zsa694tKkAby0JklnjjJ7HhGS1Q5gZ9jiJgolR6o/kbTYdDh3LqMcPN8LIeQIbL8cOhNVg97CkIg1u4A1040LzDS4EOSI7lf5rF9IraZ9WSuKzyt8uBULeiDijky"
+  "Signature": "iib6TaFyLRkpc1ZUkI/hw8dtocCSRWl3d\u002BVYS387\u002Bf\u002BnKEBsffmQsn/gK5A7k9bpNqECb/EDFWtIGhONfL84pOqny0aNpGdNYcTtZB5rtYfbbKRBQYC7lwUGVHP9yo2Gy3GDgvieL1a\u002BLVuYLBm8sdPm4/oc\u002BPVnqYd/0Fdh\u002BjR4bLnPICW0ClA3GsRpQW3T8APsqbrwR3d1uHUmj4PmtPyVLetcVxsgp/iE2YG0OiTa7LxxY1uT7QIKtIz2883v0uqh2VxXxI2sHVEY51C/FA3ck/3yCIbFkfIF0BZXw0a2T1sojj0haMF/qTFSdVPu86X1yX\u002BcJg1\u002B9NBBf5W8R2HUzkrJLBH0X9/1CkduQaKHVfrNpi8Y2vvvhnb0eALBgxEvmgZ6Vq4Gap/3D3NFVmyobL2HXcn3tPiX6zE0NpdzS8sY2Gbxk8FVu2JkVGUj0Ahr\u002BEkqrNrJW0hwDzCefUOhIg3EukbmoSkTPftIDvGbPWOIKNmtvqMtE6u76Bf\u002B"
 }
