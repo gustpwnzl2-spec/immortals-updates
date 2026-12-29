@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.137",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.137 · World Trade",
+    "description": "Atualização da World Trade para os itens de Equipment e Consumables do L2 Store, incluindo o pacote e a Cloak of Protection. Feche o jogo e atualize pelo launcher para receber a correção.",
+    "date": "2026-12-29",
+    "order": -78
+  },
+  {
     "id": "celestial-1.0.136",
     "category": "atualizacoes",
     "title": "Celestial 1.0.136 · Uma tela por dispositivo",
