@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.134",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.134 · Losangos e Magic Tablets",
+    "description": "Ajustamos a exibição dos losangos de nível quando monstros desaparecem. Agora os Magic Tablets de quest, selados e de Solo Boss podem ser combinados para aprender skills de classe. Entre os tablets, só o de Solo Boss pode ser vendido no World Trade. Feche o jogo e atualize pelo launcher.",
+    "date": "2026-12-28",
+    "order": -75
+  },
+  {
     "id": "celestial-1.0.133",
     "category": "atualizacoes",
     "title": "Celestial 1.0.133 · Nível dos monstros",
