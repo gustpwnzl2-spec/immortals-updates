@@ -1,5 +1,13 @@
 [
   {
+    "id": "celestial-1.0.135",
+    "category": "atualizacoes",
+    "title": "Celestial 1.0.135 · Estabilidade ao desconectar",
+    "description": "Ajustamos a limpeza das referências aos monstros ao sair do mapa ou perder a conexão, mantendo os losangos de nível. Feche todas as janelas do jogo e atualize pelo launcher.",
+    "date": "2026-12-28",
+    "order": -76
+  },
+  {
     "id": "celestial-1.0.134",
     "category": "atualizacoes",
     "title": "Celestial 1.0.134 · Losangos e Magic Tablets",

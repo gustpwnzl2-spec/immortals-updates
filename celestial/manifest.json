@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.134",
-  "ManifestId": "celestial-1.0.134",
+  "Version": "1.0.135",
+  "ManifestId": "celestial-1.0.135",
   "Files": [
     {
       "Path": "SysTextures/CelestialPvPOverlay.utx",
@@ -3346,9 +3346,9 @@
     },
     {
       "Path": "system/MobB.u",
-      "Sha256": "1114330896AF11C797341E33A3BA88CF6C807C4FE36CC9F95574C81096451CC7",
-      "Size": 2561863,
-      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.134/system__MobB.u"
+      "Sha256": "B9150D5904348421D54D5E3A89D2BB9A87470D55AB719EE8ADBDB7DB40A7B179",
+      "Size": 2562976,
+      "DownloadUrl": "https://github.com/gustpwnzl2-spec/immortals-updates/releases/download/celestial-1.0.135/system__MobB.u"
     },
     {
       "Path": "SysTextures/CelestialChatArt001.utx",
@@ -3408,5 +3408,5 @@
   "RemovedFiles": [
     "SysTextures/PrideInspect.utx"
   ],
-  "Signature": "SxasePoYc67QXsHqb4D\u002BkuD/fsrK6Jpn34ErDc8Tx5iPv4mxef68OtXBedx0gODNggKXBKPxbKRi71yp18oxCkXlzVFYl2HpaLzSFtwB\u002BIntut3UfHCCpxnD/cHQ9lXJfRNrXlqdftojk4p2wJ3hyBiCqWAYmP/w7thH3Z/Ej0XM2n9vXE0eKN/boxgsTnK0ilj\u002BdSZFGYX6jQ6EaQ0LrWX76yS521\u002BwoM6fMtW4pFRTpsiRKASsIlDGa1zGL39qd9oc2uCzHE2gK7CwHLi4E7GcGpqahVHRT/ySfH9HPOQVGHYKVRkBLHgE4z1oa4pVRBYQh6iLIlnA\u002BYnl7AsNIMwdZtzjXeTXit1L6CCRSYNuKz8ISZe\u002BNIV\u002BglgOOjRtLqor7j5vMGf8lSiDnrNZYuqJVlBaQkmMyy/jqHT8MFCpjz24SyLraHD\u002BnhJmq0CJUyxAeeil/nBvCcvWlNTiGDRF13JKzHnLyb7hEtuxW3DXdltUkrBuAy7AgPSBXoI9"
+  "Signature": "jhfHc5fIc7GFJ87fOGb5Fzdnv2vP/W\u002Bf52nm9tXj7lv8paIx4Q1D6UdV/Nz4ofBoV31NaM\u002BQUBRh67CHCy19Upc0st94rOVpAxd8fppUfD4xK3MQQG7R7vBVtomXbPqVVuLepfjLPJLGO2wlTJdx8tt2Fqzg6NJPnFhmKyQJCLSSIWWq7iKgIyEp\u002BNNwqXL4ExUIbG6saBqBzEpjKELdvBaivtepRAgwY13n9bUeBaXMwl0jyQlJLl5gqpGnUBpVyIp\u002BfL/gGsxu0FOEMNa69XbiFwv9Z9nJ\u002BTM/DAy69Fk/8mRYrW30QHNVexUX\u002Bi\u002BiiFGUHYr1OD\u002BKEotwDAkPG1HlakQxm6S0ILSxpFKh7pr5iY8QQEXVdxZ6bnbRXePxsOk1Zsa694tKkAby0JklnjjJ7HhGS1Q5gZ9jiJgolR6o/kbTYdDh3LqMcPN8LIeQIbL8cOhNVg97CkIg1u4A1040LzDS4EOSI7lf5rF9IraZ9WSuKzyt8uBULeiDijky"
 }
